@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contoh Company Profile — Alat Lab</title>
+<meta name="claude:search" content="Contoh website company profile untuk perusahaan penyedia alat laboratorium yang kuat di tender dan proyek pengadaan. Halaman tunggal bergulir: top bar kontak, hero dengan ilustrasi lab, kategori produk bergambar, alasan memilih, tentang, klien, artikel edukasi, rekam jejak, legalitas, kontak, dan newsletter. Tampilan korporat biru yang bersih dan terpercaya. Template demo portofolio jasa pembuatan website.">
+<style>
+  /* Layout: company profile bergulir — top bar + header lengket, hero biru 2 kolom, pita produk/layanan, footer navy + newsletter */
+  :root{
+    --bar:#0d2a54; --navy:#0d2a54;
+    --brand:#1a56b0; --brand-2:#2f7fe0; --brand-ink:#ffffff;
+    --bg:#ffffff; --surface:#ffffff; --surface-2:#eef4fc; --tint:#f4f9ff;
+    --ink:#112235; --muted:#55687e; --line:#dbe6f2; --soft:#e4effb;
+    --fd:"Plus Jakarta Sans",system-ui,sans-serif; --fb:"Inter",system-ui,sans-serif;
+    --wrap:1180px;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --bg:#0a141f; --surface:#102031; --surface-2:#132840; --tint:#0f2033;
+    --ink:#e7eef6; --muted:#94a6ba; --line:#223a52; --soft:#112a46;
+    --brand:#3a7fe0; --brand-2:#5096f2; color-scheme:dark;
+  }}
+  :root[data-theme="dark"]{
+    --bg:#0a141f; --surface:#102031; --surface-2:#132840; --tint:#0f2033;
+    --ink:#e7eef6; --muted:#94a6ba; --line:#223a52; --soft:#112a46;
+    --brand:#3a7fe0; --brand-2:#5096f2; color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:var(--fd);margin:0;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
+  p{margin:0} a{color:inherit;text-decoration:none} img{max-width:100%}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+  .tnum{font-variant-numeric:tabular-nums}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- Demo badge -->
+<style>.demo-badge{position:fixed;right:12px;bottom:12px;z-index:300;background:var(--ink);color:var(--bg);font-family:var(--fb);font-size:11px;font-weight:600;padding:6px 12px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);opacity:.9}</style>
+<div class="demo-badge">CONTOH / DEMO · isi dapat diganti</div>
+
+<!-- Utility top bar -->
+<style>
+  .topbar{background:var(--bar);color:#c6d6ec;font-size:12.5px}
+  .topbar-in{display:flex;align-items:center;gap:20px;min-height:40px;flex-wrap:wrap;padding:7px 0}
+  .topbar a{color:#c6d6ec} .topbar a:hover{color:#fff}
+  .tb-item{display:inline-flex;align-items:center;gap:7px}
+  .tb-item svg{width:14px;height:14px;stroke:currentColor;stroke-width:1.8;fill:none}
+  .tb-right{margin-left:auto;display:flex;align-items:center;gap:16px}
+  .tb-sep{color:#44618c}
+  .tb-soc{display:flex;gap:10px}
+  .tb-soc svg{width:15px;height:15px;stroke:currentColor;stroke-width:1.7;fill:none}
+  @media (max-width:720px){.tb-right .tb-ship,.tb-sep{display:none}}
+</style>
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <a class="tb-item" href="#kontak"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 7l8 6 8-6"/></svg>info@perusahaananda.com</a>
+    <a class="tb-item" href="#kontak"><svg viewBox="0 0 24 24"><path d="M4 4h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 2 6a2 2 0 0 1 2-2z"/></svg>+62 274 123 456</a>
+    <div class="tb-right">
+      <span class="tb-item tb-ship"><svg viewBox="0 0 24 24"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17" r="1.6"/><circle cx="17.5" cy="17" r="1.6"/></svg>Pengiriman Seluruh Indonesia</span>
+      <span class="tb-sep">|</span>
+      <a href="#kontak">Customer Support</a>
+      <span class="tb-soc">
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M11 9l4 3-4 3z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.1M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.1"/></svg></a>
+      </span>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<style>
+  .hd{position:sticky;top:0;z-index:200;background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .hd-in{display:flex;align-items:center;gap:22px;height:72px}
+  .brand{display:flex;align-items:center;gap:11px}
+  .brand .logo{width:40px;height:40px;flex:0 0 auto}
+  .brand b{font-family:var(--fd);font-weight:800;font-size:19px;color:var(--ink);line-height:1}
+  .brand small{display:block;font-size:10.5px;color:var(--brand);font-weight:600;letter-spacing:.02em;margin-top:2px}
+  .menu{display:flex;align-items:center;gap:4px;margin-left:12px}
+  .menu>a,.drop>button{display:inline-flex;align-items:center;gap:5px;padding:9px 13px;border-radius:8px;font-size:14px;font-weight:600;color:var(--muted);background:none;border:0;font-family:var(--fb);cursor:pointer}
+  .menu>a:hover,.drop:hover>button{color:var(--brand);background:var(--soft)}
+  .menu>a.active{color:var(--brand)}
+  .drop{position:relative}
+  .drop>button svg{width:13px;height:13px;stroke:currentColor;stroke-width:2.2;fill:none}
+  .drop-menu{position:absolute;top:calc(100% + 6px);left:0;min-width:210px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 40px rgba(13,42,84,.14);padding:7px;opacity:0;visibility:hidden;transform:translateY(6px);transition:.16s}
+  .drop:hover .drop-menu{opacity:1;visibility:visible;transform:translateY(0)}
+  .drop-menu a{display:block;padding:9px 11px;border-radius:8px;font-size:13.5px;color:var(--ink)}
+  .drop-menu a:hover{background:var(--soft);color:var(--brand)}
+  .hd-right{margin-left:auto;display:flex;align-items:center;gap:12px}
+  .search{position:relative}
+  .search input{width:180px;background:var(--surface-2);border:1px solid var(--line);border-radius:9px;padding:9px 34px 9px 13px;font-size:13.5px;color:var(--ink)}
+  .search svg{position:absolute;right:11px;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:var(--muted);stroke-width:2;fill:none}
+  .hd-cta{background:var(--brand);color:#fff;padding:11px 18px;border-radius:9px;font-size:14px;font-weight:700;font-family:var(--fd);white-space:nowrap}
+  .hd-cta:hover{background:var(--brand-2)}
+  .burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);align-items:center;justify-content:center;cursor:pointer}
+  .burger svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none}
+  @media (max-width:1080px){.search{display:none}}
+  @media (max-width:960px){
+    .menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:var(--surface);border-bottom:1px solid var(--line);padding:10px max(20px,env(safe-area-inset-left))}
+    .menu.open{display:flex}
+    .drop-menu{display:none}
+    .drop>button{justify-content:space-between;width:100%}
+    .hd-cta{display:none}
+    .burger{display:flex}
+  }
+</style>
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="#top">
+      <svg class="logo" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="var(--brand)"/><path d="M16 9h8v2h-2v6.2l6.3 10.9A3 3 0 0 1 25.7 33H14.3a3 3 0 0 1-2.6-4.9L18 17.2V11h-2V9z" fill="#fff"/><circle cx="20" cy="26" r="2.3" fill="var(--brand-2)"/></svg>
+      <span><b>Nama Perusahaan Anda</b><small>Instrumen &amp; Pengadaan Lab</small></span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#top" class="active">Beranda</a>
+      <div class="drop">
+        <button type="button">Produk <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="drop-menu">
+          <a href="#produk">Instrumen Laboratorium</a>
+          <a href="#produk">Reagen &amp; Bahan Kimia</a>
+          <a href="#produk">Alat Ukur &amp; Kalibrasi</a>
+          <a href="#produk">Furnitur &amp; Safety Lab</a>
+        </div>
+      </div>
+      <div class="drop">
+        <button type="button">Layanan <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="drop-menu">
+          <a href="#layanan">Pengadaan &amp; Tender</a>
+          <a href="#layanan">Instalasi &amp; Commissioning</a>
+          <a href="#layanan">Kalibrasi &amp; Perawatan</a>
+          <a href="#layanan">Pelatihan &amp; After-Sales</a>
+        </div>
+      </div>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#artikel">Artikel &amp; Edukasi</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <div class="hd-right">
+      <div class="search"><input type="search" placeholder="Cari produk…" aria-label="Cari produk"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg></div>
+      <a href="#kontak" class="hd-cta">Hubungi Kami</a>
+      <button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+<span id="top"></span>
+
+<!-- Hero -->
+<style>
+  .hero{background:linear-gradient(180deg,var(--tint),var(--bg));position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;top:-120px;left:-120px;width:360px;height:360px;background:radial-gradient(circle,rgba(47,127,224,.18),transparent 70%);border-radius:50%}
+  .hero-in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:56px 0 60px}
+  .pill{display:inline-flex;align-items:center;gap:9px;background:var(--soft);color:var(--brand);font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;margin-bottom:20px}
+  .pill svg{width:16px;height:16px;fill:var(--brand)}
+  .hero h1{font-size:clamp(32px,5vw,52px);color:var(--ink)}
+  .hero h1 .hl{color:var(--brand)}
+  .hero .lead{margin-top:18px;font-size:17px;color:var(--muted);max-width:50ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 23px;border-radius:10px;font-family:var(--fd);font-weight:700;font-size:15px;cursor:pointer;border:1.5px solid transparent}
+  .btn svg{width:17px;height:17px;stroke:currentColor;stroke-width:2;fill:none}
+  .btn-primary{background:var(--brand);color:#fff} .btn-primary:hover{background:var(--brand-2)}
+  .btn-out{background:var(--surface);color:var(--brand);border-color:var(--line)} .btn-out:hover{border-color:var(--brand)}
+  .dots{display:flex;gap:7px;margin-top:26px}
+  .dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+  .dots i:first-child{width:24px;border-radius:9px;background:var(--brand)}
+  .hero-visual{position:relative}
+  .visual-panel{background:linear-gradient(160deg,#dcebfb,#eaf3fd);border-radius:22px;padding:30px;aspect-ratio:1/.92;display:grid;place-items:center;border:1px solid var(--line)}
+  :root[data-theme="dark"] .visual-panel{background:linear-gradient(160deg,#102a46,#0d2037)}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .visual-panel{background:linear-gradient(160deg,#102a46,#0d2037)}}
+  .float-card{position:absolute;right:-6px;top:28px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 44px rgba(13,42,84,.16);padding:14px}
+  .fc-row{display:flex;align-items:center;gap:11px;padding:9px 6px}
+  .fc-row+.fc-row{border-top:1px solid var(--line)}
+  .fc-row .ic{width:34px;height:34px;border-radius:9px;background:var(--soft);display:grid;place-items:center;flex:0 0 auto}
+  .fc-row .ic svg{width:18px;height:18px;stroke:var(--brand);stroke-width:1.9;fill:none}
+  .fc-row b{font-family:var(--fd);font-size:13px;display:block;color:var(--ink)}
+  .fc-row span{font-size:11.5px;color:var(--muted)}
+  @media (max-width:960px){.hero-in{grid-template-columns:1fr;gap:32px;padding:40px 0 44px}.float-card{right:10px;top:14px}}
+  @media (max-width:420px){.float-card{position:static;margin-top:16px;box-shadow:none}}
+</style>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="pill"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6" stroke="#fff" stroke-width="2.5" fill="none"/></svg>Solusi Lengkap Alat Laboratorium</span>
+      <h1>Perlengkapan tepat untuk <span class="hl">sains lebih baik</span></h1>
+      <p class="lead">Penyedia alat laboratorium berkualitas untuk mendukung riset, pendidikan, dan industri di Indonesia — siap mendampingi pengadaan dan tender Anda.</p>
+      <div class="hero-cta">
+        <a href="#produk" class="btn btn-primary">Jelajahi Produk <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#kontak" class="btn btn-out"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2 1 3 1 5h12c0-2 1-3 1-5a7 7 0 0 0-7-7zM9 19h6M10 22h4"/></svg>Konsultasi Sekarang</a>
+      </div>
+      <div class="dots"><i></i><i></i><i></i></div>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-panel">
+        <svg viewBox="0 0 320 300" width="100%" style="max-width:340px" fill="none" aria-label="Ilustrasi alat laboratorium">
+          <!-- molecule accent -->
+          <g stroke="var(--brand-2)" stroke-width="2.5" opacity=".55"><line x1="250" y1="46" x2="286" y2="30"/><line x1="250" y1="46" x2="268" y2="80"/></g>
+          <g fill="var(--brand-2)" opacity=".8"><circle cx="250" cy="46" r="8"/><circle cx="288" cy="28" r="6"/><circle cx="270" cy="84" r="6"/></g>
+          <!-- beaker -->
+          <path d="M60 150h54v70a14 14 0 0 1-14 14H74a14 14 0 0 1-14-14z" fill="#fff" stroke="var(--brand)" stroke-width="3"/>
+          <path d="M62 196h50v24a12 12 0 0 1-12 12H74a12 12 0 0 1-12-12z" fill="var(--brand-2)" opacity=".85"/>
+          <rect x="56" y="146" width="62" height="8" rx="4" fill="var(--brand)"/>
+          <circle cx="78" cy="210" r="3" fill="#fff" opacity=".7"/><circle cx="96" cy="220" r="2.5" fill="#fff" opacity=".6"/>
+          <!-- erlenmeyer flask -->
+          <path d="M168 118h34v30l30 70a16 16 0 0 1-15 22h-64a16 16 0 0 1-15-22l30-70z" fill="#fff" stroke="var(--brand)" stroke-width="3"/>
+          <path d="M150 210a16 16 0 0 0 15 20h64a16 16 0 0 0 15-20l-10-24h-78z" fill="var(--brand)" opacity=".85"/>
+          <rect x="164" y="112" width="42" height="9" rx="4.5" fill="var(--brand)"/>
+          <circle cx="178" cy="206" r="3.5" fill="#fff" opacity=".7"/><circle cx="196" cy="214" r="2.5" fill="#fff" opacity=".6"/><circle cx="210" cy="200" r="2.5" fill="#fff" opacity=".55"/>
+          <!-- test tubes in stand -->
+          <rect x="250" y="150" width="46" height="12" rx="4" fill="var(--brand)" opacity=".25"/>
+          <rect x="256" y="120" width="12" height="78" rx="6" fill="#fff" stroke="var(--brand)" stroke-width="2.5"/>
+          <rect x="278" y="120" width="12" height="78" rx="6" fill="#fff" stroke="var(--brand)" stroke-width="2.5"/>
+          <rect x="256" y="168" width="12" height="30" rx="6" fill="var(--brand-2)" opacity=".85"/>
+          <rect x="278" y="156" width="12" height="42" rx="6" fill="var(--brand-2)" opacity=".7"/>
+        </svg>
+      </div>
+      <div class="float-card">
+        <div class="fc-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/></svg></span><div><b>Produk Berkualitas</b><span>Bergaransi resmi</span></div></div>
+        <div class="fc-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2 1 3 1 5h12c0-2 1-3 1-5a7 7 0 0 0-7-7zM9 19h6"/></svg></span><div><b>Layanan Profesional</b><span>Tim bersertifikat</span></div></div>
+        <div class="fc-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><div><b>After Sales Support</b><span>Purnajual responsif</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Product categories -->
+<style>
+  .kick{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--brand);margin-bottom:11px}
+  .kick::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--brand)}
+  .sec{padding:66px 0}
+  .sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:30px;flex-wrap:wrap}
+  .sec-top h2{font-size:clamp(24px,3.2vw,32px)}
+  .see-all{color:var(--brand);font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+  .see-all svg{width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none}
+  .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .cat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;transition:transform .12s,box-shadow .12s,border-color .12s}
+  .cat:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,42,84,.12);border-color:var(--brand)}
+  .cat .thumb{background:linear-gradient(160deg,var(--tint),var(--soft));border-radius:11px;aspect-ratio:1.4/1;display:grid;place-items:center;margin-bottom:13px}
+  :root[data-theme="dark"] .cat .thumb{background:linear-gradient(160deg,#0f2338,#13293f)}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cat .thumb{background:linear-gradient(160deg,#0f2338,#13293f)}}
+  .cat .thumb svg{width:58px;height:58px;stroke:var(--brand);stroke-width:1.5;fill:none}
+  .cat b{font-family:var(--fd);font-size:14.5px;color:var(--ink)}
+  @media (max-width:980px){.cat-grid{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:640px){.cat-grid{grid-template-columns:1fr 1fr}}
+</style>
+<section class="sec" id="produk">
+  <div class="wrap">
+    <div class="sec-top">
+      <div>
+        <span class="kick">Kategori Produk</span>
+        <h2>Solusi alat laboratorium untuk berbagai kebutuhan</h2>
+      </div>
+      <a href="#kontak" class="see-all">Lihat Semua Produk <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="cat-grid">
+      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="4"/><path d="M24 8v6M40 24h-6M24 40v-6M8 24h6"/></svg></div><b>Centrifuge</b></div>
+      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><rect x="6" y="18" width="36" height="16" rx="3"/><rect x="11" y="22" width="14" height="8" rx="1"/><circle cx="34" cy="26" r="3"/><path d="M14 18v-5h8v5"/></svg></div><b>Spektrofotometer</b></div>
+      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><path d="M20 10h6l-1 10h-4z"/><path d="M22 20c-5 2-8 7-8 13h20c0-6-3-11-8-13"/><path d="M14 38h20"/><circle cx="23" cy="13" r="2"/></svg></div><b>Mikroskop</b></div>
+      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><rect x="10" y="8" width="28" height="32" rx="3"/><rect x="15" y="13" width="18" height="16" rx="2"/><path d="M15 34h12"/></svg></div><b>Inkubator</b></div>
+      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><path d="M10 34h28"/><rect x="20" y="30" width="8" height="4"/><rect x="12" y="14" width="24" height="16" rx="2"/><path d="M18 14v-4h12v4"/></svg></div><b>Timbangan Analitik</b></div>
+      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><path d="M20 8h8v2h-2v8l7 16a3 3 0 0 1-3 4H22a3 3 0 0 1-3-4l7-16v-8h-2z"/></svg></div><b>Glassware</b></div>
+      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><rect x="14" y="12" width="7" height="26" rx="3"/><rect x="27" y="12" width="7" height="26" rx="3"/><path d="M12 12h11M25 12h11"/></svg></div><b>Consumable</b></div>
+      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="15"/><path d="M24 16v8l5 5"/></svg></div><b>Lainnya</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- Why choose -->
+<style>
+  .why{background:var(--surface-2)}
+  .why-in{display:grid;grid-template-columns:auto repeat(4,1fr);gap:28px;align-items:center;padding:30px 0}
+  .why h3{font-size:19px;white-space:nowrap}
+  .why-item{display:flex;align-items:center;gap:12px}
+  .why-item .ic{width:44px;height:44px;border-radius:11px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;flex:0 0 auto}
+  .why-item .ic svg{width:22px;height:22px;stroke:var(--brand);stroke-width:1.8;fill:none}
+  .why-item b{font-family:var(--fd);font-size:14px;display:block;line-height:1.25}
+  .why-item span{font-size:12.5px;color:var(--muted)}
+  @media (max-width:980px){.why-in{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.why-in{grid-template-columns:1fr}.why h3{white-space:normal}}
+</style>
+<section class="why">
+  <div class="wrap why-in">
+    <h3>Mengapa Memilih Kami?</h3>
+    <div class="why-item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><div><b>Produk Lengkap</b><span>&amp; berkualitas</span></div></div>
+    <div class="why-item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><div><b>Harga Kompetitif</b><span>sesuai anggaran</span></div></div>
+    <div class="why-item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2 1 3 1 5h12c0-2 1-3 1-5a7 7 0 0 0-7-7zM9 19h6"/></svg></span><div><b>Tim Support</b><span>profesional</span></div></div>
+    <div class="why-item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17" r="1.6"/><circle cx="17.5" cy="17" r="1.6"/></svg></span><div><b>Pengiriman</b><span>seluruh Indonesia</span></div></div>
+  </div>
+</section>
+
+<!-- About + Clients + Articles (3 blocks) -->
+<style>
+  .about-in{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+  .about-copy h2{font-size:clamp(24px,3.2vw,32px);margin-bottom:15px}
+  .about-copy p{color:var(--muted);font-size:16px;margin-bottom:14px}
+  .about-copy .btn{margin-top:10px}
+  .about-figure{background:linear-gradient(160deg,var(--tint),var(--soft));border:1px solid var(--line);border-radius:20px;padding:30px;display:grid;gap:14px}
+  :root[data-theme="dark"] .about-figure{background:linear-gradient(160deg,#0f2338,#13293f)}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .about-figure{background:linear-gradient(160deg,#0f2338,#13293f)}}
+  .af-row{display:flex;gap:13px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:15px}
+  .af-row .ic{width:38px;height:38px;border-radius:9px;background:var(--soft);display:grid;place-items:center;flex:0 0 auto}
+  .af-row .ic svg{width:19px;height:19px;stroke:var(--brand);stroke-width:1.9;fill:none}
+  .af-row b{font-family:var(--fd);font-size:15px;display:block;margin-bottom:2px}
+  .af-row p{font-size:13.5px;color:var(--muted);margin:0}
+  @media (max-width:860px){.about-in{grid-template-columns:1fr;gap:30px}}
+</style>
+<section class="sec" id="tentang">
+  <div class="wrap about-in">
+    <div class="about-copy">
+      <span class="kick">Tentang Kami</span>
+      <h2>Mitra terpercaya untuk kemajuan sains</h2>
+      <p>Nama Perusahaan Anda hadir sebagai mitra terpercaya dalam pengadaan alat laboratorium dengan kualitas terbaik dan layanan profesional. Kami melayani institusi pendidikan, kesehatan, industri, dan pemerintahan.</p>
+      <p>Berpengalaman menangani proyek dan tender dengan dokumentasi rapi dan tepat waktu, didukung tim teknis bersertifikat dan jaringan prinsipal resmi.</p>
+      <a href="#kontak" class="btn btn-primary">Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="about-figure">
+      <div class="af-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg></span><div><b>Legalitas lengkap</b><p>NIB, SIUP, dan dokumen siap untuk persyaratan tender.</p></div></div>
+      <div class="af-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.1L12 17l-5.5 2.3 1-6.1L3 8.9 9 8z"/></svg></span><div><b>Distributor resmi</b><p>Produk bergaransi dari merek instrumen ternama.</p></div></div>
+      <div class="af-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><div><b>Tepat waktu</b><p>98% proyek selesai sesuai jadwal yang disepakati.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Clients -->
+<style>
+  .clients{background:var(--surface-2);padding:44px 0}
+  .clients .lbl{text-align:center;font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.03em;margin-bottom:22px}
+  .logos{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+  .logo-box{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 22px;color:var(--muted)}
+  .logo-box svg{width:26px;height:26px;stroke:var(--muted);stroke-width:1.6;fill:none;flex:0 0 auto}
+  .logo-box b{font-family:var(--fd);font-size:15px;color:var(--ink);opacity:.72}
+  .logo-box small{display:block;font-size:10px;letter-spacing:.08em}
+</style>
+<section class="clients">
+  <div class="wrap">
+    <div class="lbl">Dipercaya oleh berbagai institusi <span style="opacity:.6">(logo contoh — ganti dengan klien asli)</span></div>
+    <div class="logos">
+      <div class="logo-box"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg><b>Universitas<small>PENDIDIKAN</small></b></div>
+      <div class="logo-box"><svg viewBox="0 0 24 24"><path d="M12 2v20M5 8h14M7 22V8M17 22V8"/></svg><b>Rumah Sakit<small>KESEHATAN</small></b></div>
+      <div class="logo-box"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12"/><path d="M7 9V5h10v4M10 13h4"/></svg><b>Industri<small>MANUFAKTUR</small></b></div>
+      <div class="logo-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg><b>Dinas &amp; BUMN<small>PEMERINTAH</small></b></div>
+      <div class="logo-box"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20V10l6-5 6 5v10"/></svg><b>Lembaga Riset<small>PENELITIAN</small></b></div>
+    </div>
+  </div>
+</section>
+
+<!-- Articles -->
+<style>
+  .art-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .art{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .12s,box-shadow .12s}
+  .art:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,42,84,.12)}
+  .art .cover{aspect-ratio:1.9/1;background:linear-gradient(135deg,var(--brand),var(--brand-2));position:relative;display:grid;place-items:center}
+  .art .cover svg{width:46px;height:46px;stroke:#fff;stroke-width:1.5;fill:none;opacity:.9}
+  .art .date{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.9);color:var(--brand);font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px}
+  .art-body{padding:18px}
+  .art-body h4{font-size:16px;margin-bottom:8px}
+  .art-body p{font-size:13.5px;color:var(--muted);margin-bottom:12px}
+  .art-body a{color:var(--brand);font-weight:600;font-size:13.5px;display:inline-flex;align-items:center;gap:6px}
+  .art-body a svg{width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none}
+  @media (max-width:860px){.art-grid{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="artikel">
+  <div class="wrap">
+    <div class="sec-top">
+      <div><span class="kick">Artikel &amp; Edukasi</span><h2>Tips &amp; insight seputar dunia laboratorium</h2></div>
+      <a href="#artikel" class="see-all">Lihat Semua Artikel <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="art-grid">
+      <article class="art"><div class="cover"><span class="date">24 Okt 2026</span><svg viewBox="0 0 24 24"><path d="M9 3h6v2h-2v6l5 9H6l5-9V5H9z"/></svg></div><div class="art-body"><h4>Tips merawat alat laboratorium agar lebih awet</h4><p>Langkah perawatan rutin untuk menjaga akurasi dan umur pakai instrumen.</p><a href="#artikel">Baca Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="art"><div class="cover"><span class="date">12 Okt 2026</span><svg viewBox="0 0 24 24"><path d="M20 10h-6l-2-7-4 18-2-9H2"/></svg></div><div class="art-body"><h4>Panduan memilih mikroskop sesuai kebutuhan</h4><p>Hal yang perlu diperhatikan sebelum membeli mikroskop untuk lab Anda.</p><a href="#artikel">Baca Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="art"><div class="cover"><span class="date">30 Sep 2026</span><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><div class="art-body"><h4>Pentingnya kalibrasi rutin untuk hasil akurat</h4><p>Mengapa kalibrasi tertelusur menjadi kunci keandalan data lab.</p><a href="#artikel">Baca Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- Track record + Legal (credibility for tender) -->
+<style>
+  .proof{background:var(--navy);color:#dce8f6}
+  .proof-in{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:40px 0;text-align:center}
+  .proof .n{font-family:var(--fd);font-weight:800;font-size:38px;color:#fff}
+  .proof .l{font-size:13.5px;color:#9fb6d2;margin-top:4px}
+  @media (max-width:640px){.proof-in{grid-template-columns:1fr 1fr;gap:26px 18px}}
+</style>
+<section class="proof">
+  <div class="wrap proof-in">
+    <div><div class="n tnum">12+</div><div class="l">Tahun pengalaman</div></div>
+    <div><div class="n tnum">350+</div><div class="l">Proyek &amp; tender</div></div>
+    <div><div class="n tnum">200+</div><div class="l">Klien institusi</div></div>
+    <div><div class="n tnum">50+</div><div class="l">Merek prinsipal</div></div>
+  </div>
+</section>
+
+<!-- CTA + Contact -->
+<style>
+  .cta-in{display:grid;grid-template-columns:1fr 1fr;gap:44px;padding:66px 0;align-items:start}
+  .cta-left h2{font-size:clamp(25px,3.4vw,34px);margin-bottom:14px}
+  .cta-left>p{color:var(--muted);font-size:16px;margin-bottom:22px}
+  .cl-line{display:flex;align-items:center;gap:13px;padding:10px 0;font-size:15px}
+  .cl-line .ic{width:40px;height:40px;border-radius:10px;background:var(--soft);display:grid;place-items:center;flex:0 0 auto}
+  .cl-line .ic svg{width:19px;height:19px;stroke:var(--brand);stroke-width:2;fill:none}
+  .cl-line b{font-family:var(--fd);display:block}
+  .cl-line span{font-size:12.5px;color:var(--muted)}
+  .form{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 12px 36px rgba(13,42,84,.08)}
+  .form h3{font-size:19px;margin-bottom:4px}
+  .form .sub{font-size:13.5px;color:var(--muted);margin-bottom:18px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+  .field input,.field textarea{width:100%;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--ink);font-family:var(--fb);font-size:14px}
+  .field input:focus,.field textarea:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+  .field textarea{resize:vertical;min-height:84px}
+  .form button{width:100%;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:14px;font-family:var(--fd);font-weight:700;font-size:15px;cursor:pointer}
+  .form button:hover{background:var(--brand-2)}
+  .form .ok{display:none;background:var(--soft);color:var(--brand);border-radius:10px;padding:12px;font-size:14px;font-weight:600;text-align:center;margin-top:8px}
+  .form .ok.show{display:block}
+  @media (max-width:860px){.cta-in{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="sec" id="kontak">
+  <div class="wrap cta-in">
+    <div class="cta-left">
+      <span class="kick">Hubungi Kami</span>
+      <h2>Butuh penawaran untuk pengadaan Anda?</h2>
+      <p>Kirim kebutuhan Anda, tim kami akan menyiapkan penawaran dan spesifikasi lengkap dengan cepat.</p>
+      <div class="cl-line"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><b class="tnum">0812-3456-7890</b><span>WhatsApp &amp; Telepon</span></div></div>
+      <div class="cl-line"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 7l8 6 8-6"/></svg></span><div><b>info@perusahaananda.com</b><span>Email</span></div></div>
+      <div class="cl-line"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><b>Jl. Contoh No. 10, Yogyakarta</b><span>Kantor &amp; Showroom</span></div></div>
+    </div>
+    <form class="form" id="rfq">
+      <h3>Minta Penawaran (RFQ)</h3>
+      <div class="sub">Isi formulir, kami balas di jam kerja.</div>
+      <div class="field"><label for="nm">Nama / Instansi</label><input id="nm" required placeholder="Nama Anda atau instansi"></div>
+      <div class="field"><label for="em">Email / WhatsApp</label><input id="em" required placeholder="Agar kami bisa menghubungi"></div>
+      <div class="field"><label for="ms">Kebutuhan</label><textarea id="ms" required placeholder="Tuliskan alat / produk yang dibutuhkan"></textarea></div>
+      <button type="submit">Kirim Permintaan</button>
+      <div class="ok" id="ok">Terima kasih! Permintaan Anda sudah kami terima (demo — belum terkirim ke mana pun).</div>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<style>
+  footer{background:var(--navy);color:#9fb6d2}
+  .foot-top{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:30px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  .foot-brand{display:flex;align-items:center;gap:11px}
+  .foot-brand svg{width:34px;height:34px}
+  .foot-brand b{font-family:var(--fd);font-weight:800;color:#fff;font-size:17px}
+  .foot-brand small{display:block;font-size:11px;color:#9fb6d2}
+  .foot-tag{font-family:var(--fd);font-style:italic;font-size:15px;color:#c6d6ec}
+  .news{display:flex;gap:9px;align-items:center}
+  .news input{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:9px;padding:11px 14px;color:#fff;font-size:13.5px;width:200px}
+  .news input::placeholder{color:#7f97b5}
+  .news button{background:var(--brand-2);color:#fff;border:0;border-radius:9px;padding:11px 20px;font-family:var(--fd);font-weight:700;font-size:14px;cursor:pointer}
+  .foot-bot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 0;font-size:13px}
+  .foot-soc{display:flex;gap:10px}
+  .foot-soc a{width:34px;height:34px;border-radius:9px;border:1px solid rgba(255,255,255,.16);display:grid;place-items:center}
+  .foot-soc svg{width:16px;height:16px;stroke:#c6d6ec;stroke-width:1.7;fill:none}
+  @media (max-width:640px){.news input{width:150px}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#17386b"/><path d="M16 9h8v2h-2v6.2l6.3 10.9A3 3 0 0 1 25.7 33H14.3a3 3 0 0 1-2.6-4.9L18 17.2V11h-2V9z" fill="#fff"/><circle cx="20" cy="26" r="2.3" fill="var(--brand-2)"/></svg>
+        <div><b>Nama Perusahaan Anda</b><small>Together for a Smarter Laboratory</small></div>
+      </div>
+      <div class="news">
+        <input type="email" placeholder="Masukkan email Anda…" aria-label="Email newsletter">
+        <button type="button" id="subBtn">Daftar</button>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr"></span> Nama Perusahaan Anda · Contoh company profile</span>
+      <div class="foot-soc">
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M11 9l4 3-4 3z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.1M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){menu.classList.toggle('open')});
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A')menu.classList.remove('open')});
+  document.getElementById('rfq').addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('ok').classList.add('show');
+    this.querySelector('button').textContent='Terkirim ✓';
+  });
+  document.getElementById('subBtn').addEventListener('click',function(){this.textContent='Terdaftar ✓'});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
