@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,21 +9,21 @@
   /* Layout: company profile bergulir — top bar + header lengket, hero biru 2 kolom, pita produk/layanan, footer navy + newsletter */
   :root{
     --bar:#0d2a54; --navy:#0d2a54;
-    --brand:#1a56b0; --brand-2:#2f7fe0; --brand-ink:#ffffff;
-    --bg:#ffffff; --surface:#ffffff; --surface-2:#eef4fc; --tint:#f4f9ff;
-    --ink:#112235; --muted:#55687e; --line:#dbe6f2; --soft:#e4effb;
+    --brand:#1b5fc4; --brand-2:#3b86ec; --brand-ink:#ffffff;
+    --bg:#eef2f7; --surface:#ffffff; --surface-2:#e6edf6; --tint:#f4f8fd;
+    --ink:#112235; --muted:#55687e; --line:#dbe6f2; --soft:#e4effb; --blob-a:#cfe0f5; --blob-b:#9cc0ee;
     --fd:"Plus Jakarta Sans",system-ui,sans-serif; --fb:"Inter",system-ui,sans-serif;
     --wrap:1180px;
   }
   @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
     --bg:#0a141f; --surface:#102031; --surface-2:#132840; --tint:#0f2033;
     --ink:#e7eef6; --muted:#94a6ba; --line:#223a52; --soft:#112a46;
-    --brand:#3a7fe0; --brand-2:#5096f2; color-scheme:dark;
+    --brand:#3a7fe0; --brand-2:#5096f2; --blob-a:#17314d; --blob-b:#21425f; color-scheme:dark;
   }}
   :root[data-theme="dark"]{
     --bg:#0a141f; --surface:#102031; --surface-2:#132840; --tint:#0f2033;
     --ink:#e7eef6; --muted:#94a6ba; --line:#223a52; --soft:#112a46;
-    --brand:#3a7fe0; --brand-2:#5096f2; color-scheme:dark;
+    --brand:#3a7fe0; --brand-2:#5096f2; --blob-a:#17314d; --blob-b:#21425f; color-scheme:dark;
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -148,14 +148,22 @@
 
 <!-- Hero -->
 <style>
-  .hero{background:linear-gradient(180deg,var(--tint),var(--bg));position:relative;overflow:hidden}
-  .hero::before{content:"";position:absolute;top:-120px;left:-120px;width:360px;height:360px;background:radial-gradient(circle,rgba(47,127,224,.18),transparent 70%);border-radius:50%}
-  .hero-in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:56px 0 60px}
+  .hero{position:relative;overflow:hidden;background:var(--bg)}
+  .hero-photo-wrap{position:absolute;inset:0;z-index:0}
+  .hero-photo{width:100%;height:100%;object-fit:cover;object-position:center}
+  .hero-scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(112deg,var(--bg) 0%,var(--bg) 18%,color-mix(in srgb,var(--bg) 60%,transparent) 32%,color-mix(in srgb,var(--bg) 12%,transparent) 46%,transparent 58%)}
+  .hero-deco{position:absolute;inset:0;overflow:hidden;z-index:2;pointer-events:none}
+  .hero-deco .blob{position:absolute;filter:blur(1px)}
+  .hero-deco .b1{width:250px;height:250px;top:-95px;left:-100px;background:var(--blob-a);opacity:.7;border-radius:46% 54% 68% 32%/48% 42% 58% 52%}
+  .hero-deco .b2{width:150px;height:150px;top:-14px;left:40px;background:var(--blob-b);opacity:.55;border-radius:60% 40% 48% 52%/52% 58% 42% 48%}
+  .hero-deco .b3{width:78px;height:78px;top:24px;left:150px;background:var(--brand-2);opacity:.16;border-radius:52% 48% 60% 40%/54% 46% 54% 46%}
+  .hero-in{position:relative;z-index:3;min-height:500px;display:flex;align-items:center;padding-block:56px}
+  .hero-text{max-width:530px}
   .pill{display:inline-flex;align-items:center;gap:9px;background:var(--soft);color:var(--brand);font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;margin-bottom:20px}
   .pill svg{width:16px;height:16px;fill:var(--brand)}
-  .hero h1{font-size:clamp(32px,5vw,52px);color:var(--ink)}
+  .hero h1{font-size:clamp(32px,5vw,50px);color:var(--ink)}
   .hero h1 .hl{color:var(--brand)}
-  .hero .lead{margin-top:18px;font-size:17px;color:var(--muted);max-width:50ch}
+  .hero .lead{margin-top:18px;font-size:17px;color:var(--muted);max-width:46ch}
   .hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
   .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 23px;border-radius:10px;font-family:var(--fd);font-weight:700;font-size:15px;cursor:pointer;border:1.5px solid transparent}
   .btn svg{width:17px;height:17px;stroke:currentColor;stroke-width:2;fill:none}
@@ -164,61 +172,41 @@
   .dots{display:flex;gap:7px;margin-top:26px}
   .dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
   .dots i:first-child{width:24px;border-radius:9px;background:var(--brand)}
-  .hero-visual{position:relative}
-  .visual-panel{background:linear-gradient(160deg,#dcebfb,#eaf3fd);border-radius:22px;padding:30px;aspect-ratio:1/.92;display:grid;place-items:center;border:1px solid var(--line)}
-  :root[data-theme="dark"] .visual-panel{background:linear-gradient(160deg,#102a46,#0d2037)}
-  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .visual-panel{background:linear-gradient(160deg,#102a46,#0d2037)}}
-  .float-card{position:absolute;right:-6px;top:28px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 44px rgba(13,42,84,.16);padding:14px}
+  .float-card{position:absolute;right:0;top:50%;transform:translateY(-50%);width:255px;background:rgba(255,255,255,.07);backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3);border:1px solid rgba(255,255,255,.45);border-radius:14px;box-shadow:0 18px 44px rgba(13,42,84,.22);padding:14px;z-index:3}
   .fc-row{display:flex;align-items:center;gap:11px;padding:9px 6px}
-  .fc-row+.fc-row{border-top:1px solid var(--line)}
-  .fc-row .ic{width:34px;height:34px;border-radius:9px;background:var(--soft);display:grid;place-items:center;flex:0 0 auto}
+  .fc-row+.fc-row{border-top:1px solid rgba(255,255,255,.4)}
+  .fc-row .ic{width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.5);display:grid;place-items:center;flex:0 0 auto}
   .fc-row .ic svg{width:18px;height:18px;stroke:var(--brand);stroke-width:1.9;fill:none}
-  .fc-row b{font-family:var(--fd);font-size:13px;display:block;color:var(--ink)}
-  .fc-row span{font-size:11.5px;color:var(--muted)}
-  @media (max-width:960px){.hero-in{grid-template-columns:1fr;gap:32px;padding:40px 0 44px}.float-card{right:10px;top:14px}}
-  @media (max-width:420px){.float-card{position:static;margin-top:16px;box-shadow:none}}
+  .fc-row b{font-family:var(--fd);font-size:13px;display:block;color:#0d2140;text-shadow:0 1px 3px rgba(255,255,255,.6)}
+  .fc-row span{font-size:11.5px;color:#2b3a47;text-shadow:0 1px 3px rgba(255,255,255,.55)}
+  @media (max-width:860px){
+    .hero-photo-wrap{position:static;z-index:auto;padding:16px max(16px,env(safe-area-inset-left)) 0}
+    .hero-photo{height:auto;aspect-ratio:16/10;border-radius:14px}
+    .hero-scrim,.hero-deco{display:none}
+    .hero-in{flex-direction:column;align-items:stretch;min-height:0;padding-block:26px;gap:22px}
+    .hero-text{max-width:none}
+    .float-card{position:static;transform:none;width:auto;background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none;border-color:var(--line)}
+  }
 </style>
 <section class="hero">
+  <div class="hero-photo-wrap"><img class="hero-photo" src="images/hero.jpg" alt="Laboratorium riset dan pengujian"></div>
+  <div class="hero-scrim"></div>
+  <div class="hero-deco" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
   <div class="wrap hero-in">
-    <div>
+    <div class="hero-text">
       <span class="pill"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6" stroke="#fff" stroke-width="2.5" fill="none"/></svg>Solusi Lengkap Alat Laboratorium</span>
       <h1>Perlengkapan tepat untuk <span class="hl">sains lebih baik</span></h1>
-      <p class="lead">Penyedia alat laboratorium berkualitas untuk mendukung riset, pendidikan, dan industri di Indonesia — siap mendampingi pengadaan dan tender Anda.</p>
+      <p class="lead">Penyedia alat laboratorium berkualitas untuk mendukung riset, pendidikan, dan industri di Indonesia &mdash; siap mendampingi pengadaan dan tender Anda.</p>
       <div class="hero-cta">
         <a href="#produk" class="btn btn-primary">Jelajahi Produk <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a href="#kontak" class="btn btn-out"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2 1 3 1 5h12c0-2 1-3 1-5a7 7 0 0 0-7-7zM9 19h6M10 22h4"/></svg>Konsultasi Sekarang</a>
       </div>
       <div class="dots"><i></i><i></i><i></i></div>
     </div>
-    <div class="hero-visual">
-      <div class="visual-panel">
-        <svg viewBox="0 0 320 300" width="100%" style="max-width:340px" fill="none" aria-label="Ilustrasi alat laboratorium">
-          <!-- molecule accent -->
-          <g stroke="var(--brand-2)" stroke-width="2.5" opacity=".55"><line x1="250" y1="46" x2="286" y2="30"/><line x1="250" y1="46" x2="268" y2="80"/></g>
-          <g fill="var(--brand-2)" opacity=".8"><circle cx="250" cy="46" r="8"/><circle cx="288" cy="28" r="6"/><circle cx="270" cy="84" r="6"/></g>
-          <!-- beaker -->
-          <path d="M60 150h54v70a14 14 0 0 1-14 14H74a14 14 0 0 1-14-14z" fill="#fff" stroke="var(--brand)" stroke-width="3"/>
-          <path d="M62 196h50v24a12 12 0 0 1-12 12H74a12 12 0 0 1-12-12z" fill="var(--brand-2)" opacity=".85"/>
-          <rect x="56" y="146" width="62" height="8" rx="4" fill="var(--brand)"/>
-          <circle cx="78" cy="210" r="3" fill="#fff" opacity=".7"/><circle cx="96" cy="220" r="2.5" fill="#fff" opacity=".6"/>
-          <!-- erlenmeyer flask -->
-          <path d="M168 118h34v30l30 70a16 16 0 0 1-15 22h-64a16 16 0 0 1-15-22l30-70z" fill="#fff" stroke="var(--brand)" stroke-width="3"/>
-          <path d="M150 210a16 16 0 0 0 15 20h64a16 16 0 0 0 15-20l-10-24h-78z" fill="var(--brand)" opacity=".85"/>
-          <rect x="164" y="112" width="42" height="9" rx="4.5" fill="var(--brand)"/>
-          <circle cx="178" cy="206" r="3.5" fill="#fff" opacity=".7"/><circle cx="196" cy="214" r="2.5" fill="#fff" opacity=".6"/><circle cx="210" cy="200" r="2.5" fill="#fff" opacity=".55"/>
-          <!-- test tubes in stand -->
-          <rect x="250" y="150" width="46" height="12" rx="4" fill="var(--brand)" opacity=".25"/>
-          <rect x="256" y="120" width="12" height="78" rx="6" fill="#fff" stroke="var(--brand)" stroke-width="2.5"/>
-          <rect x="278" y="120" width="12" height="78" rx="6" fill="#fff" stroke="var(--brand)" stroke-width="2.5"/>
-          <rect x="256" y="168" width="12" height="30" rx="6" fill="var(--brand-2)" opacity=".85"/>
-          <rect x="278" y="156" width="12" height="42" rx="6" fill="var(--brand-2)" opacity=".7"/>
-        </svg>
-      </div>
-      <div class="float-card">
-        <div class="fc-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/></svg></span><div><b>Produk Berkualitas</b><span>Bergaransi resmi</span></div></div>
-        <div class="fc-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2 1 3 1 5h12c0-2 1-3 1-5a7 7 0 0 0-7-7zM9 19h6"/></svg></span><div><b>Layanan Profesional</b><span>Tim bersertifikat</span></div></div>
-        <div class="fc-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><div><b>After Sales Support</b><span>Purnajual responsif</span></div></div>
-      </div>
+    <div class="float-card">
+      <div class="fc-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/></svg></span><div><b>Produk Berkualitas</b><span>Bergaransi resmi</span></div></div>
+      <div class="fc-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2 1 3 1 5h12c0-2 1-3 1-5a7 7 0 0 0-7-7zM9 19h6"/></svg></span><div><b>Layanan Profesional</b><span>Tim bersertifikat</span></div></div>
+      <div class="fc-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><div><b>After Sales Support</b><span>Purnajual responsif</span></div></div>
     </div>
   </div>
 </section>
@@ -267,8 +255,9 @@
 
 <!-- Why choose -->
 <style>
-  .why{background:var(--surface-2)}
-  .why-in{display:grid;grid-template-columns:auto repeat(4,1fr);gap:28px;align-items:center;padding:30px 0}
+  .why{background:var(--bg);padding-top:6px}
+  .why-in{position:relative;overflow:hidden;display:grid;grid-template-columns:auto repeat(4,1fr);gap:28px;align-items:center;padding:26px 30px;background:var(--soft);border-radius:18px}
+  .why-in::after{content:"";position:absolute;right:0;bottom:0;width:78px;height:46px;background:linear-gradient(135deg,var(--brand-2),var(--brand));clip-path:polygon(100% 0,100% 100%,0 100%);border-radius:0 0 18px 0;opacity:.9}
   .why h3{font-size:19px;white-space:nowrap}
   .why-item{display:flex;align-items:center;gap:12px}
   .why-item .ic{width:44px;height:44px;border-radius:11px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;flex:0 0 auto}
