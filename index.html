@@ -716,7 +716,7 @@
         <div class="pk-pills" id="pkPills" role="group" aria-label="Filter pengadaan">
           <button type="button" class="pk-pill on" data-tag="all" aria-pressed="true">Semua</button>
           <button type="button" class="pk-pill" data-tag="ekatalog" aria-pressed="false">e-Katalog LKPP</button>
-          <button type="button" class="pk-pill" data-tag="tkdn" aria-pressed="false">TKDN / AKD</button>
+          <button type="button" class="pk-pill" data-tag="tkdn" aria-pressed="false">TKDN</button>
           <button type="button" class="pk-pill" data-tag="ready" aria-pressed="false">Ready Stock</button>
         </div>
         <div class="kat-sort"><label for="katSort">Urutkan:</label> <select id="katSort"><option value="pop">Terpopuler</option><option value="az">Nama A–Z</option></select></div>
@@ -1064,7 +1064,7 @@
       </div>
     </div>
     <div class="foot-bot">
-      <span>© <span id="yr"></span> Nama Perusahaan Anda · Contoh company profile</span>
+      <span>© <span id="yr"></span> Nama Perusahaan Anda · Desain contoh oleh Tri · Tidak untuk disalin tanpa izin</span>
       <div class="foot-soc">
         <a href="#" data-info="sosmed" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M11 9l4 3-4 3z"/></svg></a>
         <a href="#" data-info="sosmed" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.1M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
@@ -1212,7 +1212,7 @@
   function cocokTag(p){
     if(!cocokCari(p))return false;
     if(tagAktif==='ekatalog')return p.ekatalog;
-    if(tagAktif==='tkdn')return p.tkdn>0||p.akd;
+    if(tagAktif==='tkdn')return p.tkdn>0;
     if(tagAktif==='ready')return p.ready;
     return true;
   }
