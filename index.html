@@ -3,8 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contoh Company Profile — Alat Lab</title>
-<meta name="claude:search" content="Contoh website company profile untuk perusahaan penyedia alat laboratorium yang kuat di tender dan proyek pengadaan. Halaman tunggal bergulir: top bar kontak, hero dengan ilustrasi lab, kategori produk bergambar, alasan memilih, tentang, klien, artikel edukasi, rekam jejak, legalitas, kontak, dan newsletter. Tampilan korporat biru yang bersih dan terpercaya. Template demo portofolio jasa pembuatan website.">
+<title>Contoh Company Profile — Alat Laboratorium</title>
+<link rel="preconnect" href="https://images.unsplash.com">
+<!-- [SIAP KIRIM] keterangan halaman, ikon tab, dan pratinjau saat link dibagikan di WhatsApp -->
+<meta name="description" content="Contoh website untuk perusahaan pengadaan alat laboratorium: katalog produk, detail spesifikasi, daftar RFQ, layanan, dan legalitas.">
+<meta name="robots" content="noindex"><!-- demo jangan masuk Google; HAPUS baris ini di website final -->
+<meta name="theme-color" content="#0d2a54">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Contoh Website Perusahaan Alat Laboratorium">
+<meta property="og:description" content="Contoh website untuk perusahaan pengadaan alat laboratorium: katalog produk, detail spesifikasi, daftar RFQ, layanan, dan legalitas.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1602052577122-f73b9710adba?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=75">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2040%2040%27%3E%3Crect%20width%3D%2740%27%20height%3D%2740%27%20rx%3D%2710%27%20fill%3D%27%230d2a54%27/%3E%3Cpath%20d%3D%27M16%209h8v2h-2v6.2l6.3%2010.9A3%203%200%200%201%2025.7%2033H14.3a3%203%200%200%201-2.6-4.9L18%2017.2V11h-2V9z%27%20fill%3D%27%23e3b85a%27/%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%2726%27%20r%3D%272.3%27%20fill%3D%27%23fff%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap">
+<meta name="claude:search" content="Contoh website company profile untuk perusahaan pengadaan alat laboratorium: katalog produk, detail spesifikasi, daftar RFQ, layanan, dan legalitas.">
 <style>
   /* Layout: company profile bergulir — top bar + header lengket, hero biru 2 kolom, pita produk/layanan, footer navy + newsletter */
   :root{
@@ -63,9 +79,9 @@
       <span class="tb-sep">|</span>
       <a href="#kontak">Customer Support</a>
       <span class="tb-soc">
-        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M11 9l4 3-4 3z"/></svg></a>
-        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.1M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
-        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.1"/></svg></a>
+        <a href="#" data-info="sosmed" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M11 9l4 3-4 3z"/></svg></a>
+        <a href="#" data-info="sosmed" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.1M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
+        <a href="#" data-info="sosmed" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.1"/></svg></a>
       </span>
     </div>
   </div>
@@ -82,11 +98,13 @@
   .menu{display:flex;align-items:center;gap:4px;margin-left:12px}
   .menu>a,.drop>button{display:inline-flex;align-items:center;gap:5px;padding:9px 13px;border-radius:8px;font-size:14px;font-weight:600;color:var(--muted);background:none;border:0;font-family:var(--fb);cursor:pointer}
   .menu>a:hover,.drop:hover>button{color:#b8893b;background:rgba(227,184,90,.14)}
-  .menu>a.active{color:var(--ink);box-shadow:inset 0 -2px 0 #c79a3b;border-radius:6px 6px 0 0}
+  .menu>a.active,.drop>button.active{color:var(--ink);box-shadow:inset 0 -2px 0 #c79a3b;border-radius:6px 6px 0 0}
   .drop{position:relative}
-  .drop>button svg{width:13px;height:13px;stroke:currentColor;stroke-width:2.2;fill:none}
+  .drop>button svg{width:13px;height:13px;stroke:currentColor;stroke-width:2.2;fill:none;transition:transform .18s}
   .drop-menu{position:absolute;top:calc(100% + 6px);left:0;min-width:210px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 40px rgba(13,42,84,.14);padding:7px;opacity:0;visibility:hidden;transform:translateY(6px);transition:.16s}
-  .drop:hover .drop-menu{opacity:1;visibility:visible;transform:translateY(0)}
+  .drop:hover .drop-menu,.drop.open .drop-menu{opacity:1;visibility:visible;transform:translateY(0)}
+  .drop.open>button svg{transform:rotate(180deg)}
+  .drop.open>button{color:#b8893b;background:rgba(227,184,90,.14)}
   .drop-menu a{display:block;padding:9px 11px;border-radius:8px;font-size:13.5px;color:var(--ink)}
   .drop-menu a:hover{background:var(--soft);color:var(--brand)}
   .hd-right{margin-left:auto;display:flex;align-items:center;gap:12px}
@@ -101,8 +119,10 @@
   @media (max-width:960px){
     .menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:var(--surface);border-bottom:1px solid var(--line);padding:10px max(20px,env(safe-area-inset-left))}
     .menu.open{display:flex}
-    .drop-menu{display:none}
+    .drop-menu{display:none;position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;min-width:0;padding:2px 0 6px 12px}
+    .drop.open .drop-menu{display:block}
     .drop>button{justify-content:space-between;width:100%}
+    .drop.open>button svg{transform:rotate(180deg)}
     .hd-cta{display:none}
     .burger{display:flex}
   }
@@ -115,43 +135,28 @@
     </a>
     <nav class="menu" id="menu">
       <a href="#top" class="active">Beranda</a>
-      <div class="drop">
-        <button type="button">Produk <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
-        <div class="drop-menu">
-          <a href="#produk">Instrumen Laboratorium</a>
-          <a href="#produk">Reagen &amp; Bahan Kimia</a>
-          <a href="#produk">Alat Ukur &amp; Kalibrasi</a>
-          <a href="#produk">Furnitur &amp; Safety Lab</a>
-        </div>
-      </div>
-      <div class="drop">
-        <button type="button">Layanan <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
-        <div class="drop-menu">
-          <a href="#layanan">Pengadaan &amp; Tender</a>
-          <a href="#layanan">Instalasi &amp; Commissioning</a>
-          <a href="#layanan">Kalibrasi &amp; Perawatan</a>
-          <a href="#layanan">Pelatihan &amp; After-Sales</a>
-        </div>
-      </div>
-      <a href="#tentang">Tentang Kami</a>
+      <a href="#produk-detail" data-cat="all">Produk</a>
+      <a href="#layanan-detail" data-lpanel="pengadaan">Layanan</a>
+      <a href="#tentang-detail">Tentang Kami</a>
       <a href="#artikel">Artikel &amp; Edukasi</a>
       <a href="#kontak">Kontak</a>
     </nav>
     <div class="hd-right">
-      <div class="search"><input type="search" placeholder="Cari produk…" aria-label="Cari produk"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg></div>
+      <div class="search"><input type="search" id="cariInput" placeholder="Cari produk…" aria-label="Cari produk" autocomplete="off"><svg id="cariIkon" style="cursor:pointer" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg></div>
       <a href="#kontak" class="hd-cta">Hubungi Kami</a>
       <button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     </div>
   </div>
 </header>
 <span id="top"></span>
+<div id="home-view">
 
 <!-- Hero -->
 <style>
   .hero{position:relative;overflow:hidden;background:var(--bg)}
   .hero-photo-wrap{position:absolute;inset:0;z-index:0}
   .hero-photo{width:100%;height:100%;object-fit:cover;object-position:center}
-  .hero-scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(112deg,var(--bg) 0%,var(--bg) 18%,color-mix(in srgb,var(--bg) 60%,transparent) 32%,color-mix(in srgb,var(--bg) 12%,transparent) 46%,transparent 58%)}
+  .hero-scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(112deg,var(--bg) 0%,var(--bg) 30%,color-mix(in srgb,var(--bg) 88%,transparent) 40%,color-mix(in srgb,var(--bg) 30%,transparent) 52%,transparent 62%)}
   .hero-deco{position:absolute;inset:0;overflow:hidden;z-index:2;pointer-events:none}
   .hero-deco .blob{position:absolute;filter:blur(1px)}
   .hero-deco .b1{width:250px;height:250px;top:-95px;left:-100px;background:var(--blob-a);opacity:.7;border-radius:46% 54% 68% 32%/48% 42% 58% 52%}
@@ -190,7 +195,7 @@
   }
 </style>
 <section class="hero">
-  <div class="hero-photo-wrap"><img class="hero-photo" src="images/hero.jpg" alt="Laboratorium riset dan pengujian"></div>
+  <div class="hero-photo-wrap"><img class="hero-photo" src="https://images.unsplash.com/photo-1602052577122-f73b9710adba?auto=format&amp;fit=crop&amp;w=1800&amp;h=1000&amp;q=75" alt="Meja laboratorium dengan mikroskop dan instrumen"></div>
   <div class="hero-scrim"></div>
   <div class="hero-deco" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
   <div class="wrap hero-in">
@@ -214,8 +219,8 @@
 
 <!-- Product categories -->
 <style>
-  .kick{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--brand);margin-bottom:11px}
-  .kick::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--brand)}
+  .kick{display:inline-flex;align-items:center;gap:10px;background:var(--tint);border:1px solid var(--line);border-radius:9px;padding:7px 13px 7px 10px;font-family:var(--fd);font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--navy);margin-bottom:12px}
+  .kick::before{content:"";width:4px;height:15px;border-radius:3px;background:#c79a3b}
   .sec{padding:66px 0}
   .sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:30px;flex-wrap:wrap}
   .sec-top h2{font-size:clamp(24px,3.2vw,32px)}
@@ -239,17 +244,69 @@
         <span class="kick">Kategori Produk</span>
         <h2>Solusi alat laboratorium untuk berbagai kebutuhan</h2>
       </div>
-      <a href="#kontak" class="see-all">Lihat Semua Produk <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#produk-detail" data-cat="all" class="see-all">Lihat Semua Produk <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <div class="cat-grid">
-      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="4"/><path d="M24 8v6M40 24h-6M24 40v-6M8 24h6"/></svg></div><b>Centrifuge</b></div>
-      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><rect x="6" y="18" width="36" height="16" rx="3"/><rect x="11" y="22" width="14" height="8" rx="1"/><circle cx="34" cy="26" r="3"/><path d="M14 18v-5h8v5"/></svg></div><b>Spektrofotometer</b></div>
-      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><path d="M20 10h6l-1 10h-4z"/><path d="M22 20c-5 2-8 7-8 13h20c0-6-3-11-8-13"/><path d="M14 38h20"/><circle cx="23" cy="13" r="2"/></svg></div><b>Mikroskop</b></div>
+      <div class="cat" data-kat="instrumen" role="link" tabindex="0"><div class="thumb"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="4"/><path d="M24 8v6M40 24h-6M24 40v-6M8 24h6"/></svg></div><b>Centrifuge</b></div>
+      <div class="cat" data-kat="instrumen" role="link" tabindex="0"><div class="thumb"><svg viewBox="0 0 48 48"><rect x="6" y="18" width="36" height="16" rx="3"/><rect x="11" y="22" width="14" height="8" rx="1"/><circle cx="34" cy="26" r="3"/><path d="M14 18v-5h8v5"/></svg></div><b>Spektrofotometer</b></div>
+      <div class="cat" data-kat="instrumen" role="link" tabindex="0"><div class="thumb"><svg viewBox="0 0 48 48"><path d="M20 10h6l-1 10h-4z"/><path d="M22 20c-5 2-8 7-8 13h20c0-6-3-11-8-13"/><path d="M14 38h20"/><circle cx="23" cy="13" r="2"/></svg></div><b>Mikroskop</b></div>
       <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><rect x="10" y="8" width="28" height="32" rx="3"/><rect x="15" y="13" width="18" height="16" rx="2"/><path d="M15 34h12"/></svg></div><b>Inkubator</b></div>
-      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><path d="M10 34h28"/><rect x="20" y="30" width="8" height="4"/><rect x="12" y="14" width="24" height="16" rx="2"/><path d="M18 14v-4h12v4"/></svg></div><b>Timbangan Analitik</b></div>
-      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><path d="M20 8h8v2h-2v8l7 16a3 3 0 0 1-3 4H22a3 3 0 0 1-3-4l7-16v-8h-2z"/></svg></div><b>Glassware</b></div>
-      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><rect x="14" y="12" width="7" height="26" rx="3"/><rect x="27" y="12" width="7" height="26" rx="3"/><path d="M12 12h11M25 12h11"/></svg></div><b>Consumable</b></div>
-      <div class="cat"><div class="thumb"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="15"/><path d="M24 16v8l5 5"/></svg></div><b>Lainnya</b></div>
+      <div class="cat" data-kat="alatukur" role="link" tabindex="0"><div class="thumb"><svg viewBox="0 0 48 48"><path d="M20 6h8v5h-8zM21 11h6v15h-6zM22 26h4l-1 14h-2zM27 15h5v7M18 42h12"/></svg></div><b>Alat Ukur</b></div>
+      <div class="cat" data-kat="glassware" role="link" tabindex="0"><div class="thumb"><svg viewBox="0 0 48 48"><path d="M20 8h8v2h-2v8l7 16a3 3 0 0 1-3 4H22a3 3 0 0 1-3-4l7-16v-8h-2z"/></svg></div><b>Glassware</b></div>
+      <div class="cat" data-kat="consumable" role="link" tabindex="0"><div class="thumb"><svg viewBox="0 0 48 48"><rect x="14" y="12" width="7" height="26" rx="3"/><rect x="27" y="12" width="7" height="26" rx="3"/><path d="M12 12h11M25 12h11"/></svg></div><b>Consumable</b></div>
+      <div class="cat" data-kat="reagen" role="link" tabindex="0"><div class="thumb"><svg viewBox="0 0 48 48"><path d="M18 8h12v6H18zM20 14v4c-5 2-7 5-7 10v9a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3v-9c0-5-2-8-7-10v-4M13 26h22M13 34h22"/></svg></div><b>Reagen &amp; Kimia</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- Layanan -->
+<style>
+  .svc{background:var(--bg)}
+  .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .svc-card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px 22px 24px;transition:transform .12s,box-shadow .12s,border-color .12s;overflow:hidden;cursor:pointer}
+  .svc-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(13,42,84,.13);border-color:var(--brand)}
+  .svc-card .num{position:absolute;top:16px;right:20px;font-family:var(--fd);font-weight:800;font-size:34px;color:var(--soft);line-height:1}
+  .svc-ic{width:56px;height:56px;border-radius:14px;background:linear-gradient(160deg,#143a74,#0d2a54);display:grid;place-items:center;margin-bottom:18px}
+  .svc-ic svg{width:28px;height:28px;stroke:#e3b85a;stroke-width:1.7;fill:none}
+  .svc-card h3{font-size:17px;margin-bottom:8px}
+  .svc-card p{font-size:13.5px;color:var(--muted);line-height:1.55}
+  @media (max-width:980px){.svc-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.svc-grid{grid-template-columns:1fr}}
+</style>
+<section class="sec svc" id="layanan">
+  <div class="wrap">
+    <div class="sec-top">
+      <div>
+        <span class="kick">Layanan Kami</span>
+        <h2>Dukungan menyeluruh dari pengadaan hingga purnajual</h2>
+      </div>
+      <a href="#kontak" class="see-all">Konsultasi Kebutuhan <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card" data-lpanel="pengadaan">
+        <span class="num">01</span>
+        <div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M3 7h13l-1 9H4z"/><path d="M16 10h3l2 4v2h-5"/><circle cx="7" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></div>
+        <h3>Pengadaan &amp; Tender</h3>
+        <p>Pendampingan dokumen, spesifikasi teknis, dan penawaran untuk proyek pemerintah maupun swasta.</p>
+      </div>
+      <div class="svc-card" data-lpanel="instalasi">
+        <span class="num">02</span>
+        <div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M14 3l7 7-4 4-7-7z"/><path d="M10 7L4 13l3 3 6-6"/><path d="M4 20l3-1"/></svg></div>
+        <h3>Instalasi &amp; Commissioning</h3>
+        <p>Pemasangan, uji fungsi, dan serah terima alat siap pakai oleh teknisi berpengalaman.</p>
+      </div>
+      <div class="svc-card" data-lpanel="kalibrasi">
+        <span class="num">03</span>
+        <div class="svc-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <h3>Kalibrasi &amp; Perawatan</h3>
+        <p>Kalibrasi tertelusur dan perawatan berkala agar hasil pengukuran tetap akurat dan andal.</p>
+      </div>
+      <div class="svc-card" data-lpanel="pelatihan">
+        <span class="num">04</span>
+        <div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M12 4l9 4-9 4-9-4z"/><path d="M6 10v4c0 2 3 3 6 3s6-1 6-3v-4"/></svg></div>
+        <h3>Pelatihan &amp; After-Sales</h3>
+        <p>Pelatihan pengoperasian serta dukungan purnajual dan suku cadang jangka panjang.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -301,10 +358,10 @@
       <h2>Mitra terpercaya untuk kemajuan sains</h2>
       <p>Nama Perusahaan Anda hadir sebagai mitra terpercaya dalam pengadaan alat laboratorium dengan kualitas terbaik dan layanan profesional. Kami melayani institusi pendidikan, kesehatan, industri, dan pemerintahan.</p>
       <p>Berpengalaman menangani proyek dan tender dengan dokumentasi rapi dan tepat waktu, didukung tim teknis bersertifikat dan jaringan prinsipal resmi.</p>
-      <a href="#kontak" class="btn btn-primary">Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#tentang-detail" class="btn btn-primary">Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <div class="about-figure">
-      <div class="af-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg></span><div><b>Legalitas lengkap</b><p>NIB, SIUP, dan dokumen siap untuk persyaratan tender.</p></div></div>
+      <div class="af-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg></span><div><b>Legalitas lengkap</b><p>NIB, sertifikat, dan dokumen siap untuk persyaratan tender.</p></div></div>
       <div class="af-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.1L12 17l-5.5 2.3 1-6.1L3 8.9 9 8z"/></svg></span><div><b>Distributor resmi</b><p>Produk bergaransi dari merek instrumen ternama.</p></div></div>
       <div class="af-row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><div><b>Tepat waktu</b><p>98% proyek selesai sesuai jadwal yang disepakati.</p></div></div>
     </div>
@@ -351,14 +408,19 @@
 </style>
 <section class="sec" id="artikel">
   <div class="wrap">
-    <div class="sec-top">
-      <div><span class="kick">Artikel &amp; Edukasi</span><h2>Tips &amp; insight seputar dunia laboratorium</h2></div>
-      <a href="#artikel" class="see-all">Lihat Semua Artikel <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <div class="pagebanner">
+      <img src="https://images.unsplash.com/photo-1646956141271-05281b4ef472?auto=format&amp;fit=crop&amp;w=1400&amp;h=500&amp;q=75&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.27" alt="Artikel &amp; edukasi" loading="lazy">
+      <div class="pb-ov"></div>
+      <div class="pb-in">
+        <div class="pb-lbl">Artikel &amp; Edukasi</div>
+        <h2>Tips &amp; insight seputar dunia laboratorium</h2>
+        <p>Panduan praktis seputar perawatan, pemilihan, dan kalibrasi alat laboratorium.</p>
+      </div>
     </div>
     <div class="art-grid">
-      <article class="art"><div class="cover"><span class="date">24 Okt 2026</span><svg viewBox="0 0 24 24"><path d="M9 3h6v2h-2v6l5 9H6l5-9V5H9z"/></svg></div><div class="art-body"><h4>Tips merawat alat laboratorium agar lebih awet</h4><p>Langkah perawatan rutin untuk menjaga akurasi dan umur pakai instrumen.</p><a href="#artikel">Baca Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
-      <article class="art"><div class="cover"><span class="date">12 Okt 2026</span><svg viewBox="0 0 24 24"><path d="M20 10h-6l-2-7-4 18-2-9H2"/></svg></div><div class="art-body"><h4>Panduan memilih mikroskop sesuai kebutuhan</h4><p>Hal yang perlu diperhatikan sebelum membeli mikroskop untuk lab Anda.</p><a href="#artikel">Baca Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
-      <article class="art"><div class="cover"><span class="date">30 Sep 2026</span><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><div class="art-body"><h4>Pentingnya kalibrasi rutin untuk hasil akurat</h4><p>Mengapa kalibrasi tertelusur menjadi kunci keandalan data lab.</p><a href="#artikel">Baca Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="art"><div class="cover"><span class="date">24 Okt 2026</span><svg viewBox="0 0 24 24"><path d="M9 3h6v2h-2v6l5 9H6l5-9V5H9z"/></svg></div><div class="art-body"><h4>Tips merawat alat laboratorium agar lebih awet</h4><p>Langkah perawatan rutin untuk menjaga akurasi dan umur pakai instrumen.</p><a href="#" data-info="artikel">Baca Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="art"><div class="cover"><span class="date">12 Okt 2026</span><svg viewBox="0 0 24 24"><path d="M10 3h4l-1 7h-2zM12 10a6 6 0 0 1 5 6M6 20h12M8 16h6"/></svg></div><div class="art-body"><h4>Panduan memilih mikroskop sesuai kebutuhan</h4><p>Hal yang perlu diperhatikan sebelum membeli mikroskop untuk lab Anda.</p><a href="#" data-info="artikel">Baca Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="art"><div class="cover"><span class="date">30 Sep 2026</span><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><div class="art-body"><h4>Pentingnya kalibrasi rutin untuk hasil akurat</h4><p>Mengapa kalibrasi tertelusur menjadi kunci keandalan data lab.</p><a href="#" data-info="artikel">Baca Selengkapnya <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
     </div>
   </div>
 </section>
@@ -445,24 +507,568 @@
   .foot-soc svg{width:16px;height:16px;stroke:#c6d6ec;stroke-width:1.7;fill:none}
   @media (max-width:640px){.news input{width:150px}}
 </style>
+</div><!-- /home-view -->
+
+<!-- Detail kategori produk (model tab) -->
+<style>
+  .pdetail{padding:34px 0 72px;min-height:62vh}
+  .backhome{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font-family:var(--fb);font-weight:600;font-size:13.5px;padding:9px 15px;border-radius:9px;cursor:pointer;margin-bottom:20px}
+  .backhome:hover{border-color:var(--brand);color:var(--brand)}
+  .backhome svg{width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none}
+  .pagebanner{position:relative;border-radius:18px;overflow:hidden;margin-bottom:26px;min-height:188px;display:flex;align-items:flex-end}
+  .pagebanner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .pagebanner .pb-ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,42,84,.93),rgba(13,42,84,.6) 48%,rgba(13,42,84,.15))}
+  .pagebanner .pb-in{position:relative;padding:26px 30px;color:#fff}
+  .pagebanner .pb-lbl{font-family:var(--fd);font-weight:700;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#e6bd63;margin-bottom:8px}
+  .pagebanner h2{font-size:clamp(23px,3.2vw,32px);color:#fff;margin-bottom:6px}
+  .pagebanner p{color:rgba(255,255,255,.88);font-size:14px;max-width:580px}
+  @media (max-width:560px){.pagebanner .pb-in{padding:20px}}
+  .pagehero{position:relative;border-radius:18px;overflow:hidden;margin-bottom:26px;min-height:424px;display:flex;flex-direction:column}
+  .pagehero .hb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .pagehero .hb-ov{position:absolute;inset:0;background:linear-gradient(100deg,rgba(13,42,84,.93),rgba(13,42,84,.72) 42%,rgba(13,42,84,.32) 74%,rgba(13,42,84,.08))}
+  .pagehero .hb-in{position:relative;padding:42px 46px 0;flex:1;display:flex;flex-direction:column}
+  .pagehero .hb-lbl{font-family:var(--fd);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#e6bd63;margin-bottom:12px;display:inline-flex;align-items:center;gap:8px}
+  .pagehero .hb-lbl::before{content:"";width:22px;height:2px;background:#e6bd63}
+  .pagehero h2{font-family:var(--fd);font-size:clamp(28px,4vw,46px);line-height:1.08;color:#fff;margin-bottom:14px}
+  .pagehero h2 em{color:#9cc0ee;font-style:normal}
+  .pagehero .hb-sub{font-size:15.5px;color:rgba(255,255,255,.9);max-width:480px}
+  .pagehero .tabbar{margin-top:auto;margin-bottom:0;border-top:1px solid rgba(255,255,255,.2);border-bottom:0;padding:0 30px;gap:2px}
+  .pagehero .tab{color:rgba(255,255,255,.78);padding:15px 16px;border-bottom:3px solid transparent}
+  .pagehero .tab:hover{color:#fff}
+  .pagehero .tab.active{color:#fff;border-bottom-color:#e6bd63}
+  @media (max-width:560px){.pagehero{min-height:360px}.pagehero .hb-in{padding:24px 20px 0}.pagehero .tabbar{padding:0 4px}}
+  .tabbar{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:26px;overflow-x:auto;scrollbar-width:none}
+  .tabbar::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;background:none;border:0;font-family:var(--fb);font-weight:600;font-size:14px;color:var(--muted);padding:12px 16px;cursor:pointer;border-bottom:2.5px solid transparent;white-space:nowrap}
+  .tab:hover{color:var(--ink)}
+  .tab.active{color:var(--brand);border-bottom-color:var(--brand)}
+  .panel[hidden]{display:none}
+  .crumb{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center;margin-bottom:18px;flex-wrap:wrap}
+  .crumb a{color:var(--muted)}
+  .crumb a:hover{color:var(--brand)}
+  .crumb .sep{opacity:.5}
+  .crumb .cur{color:var(--ink);font-weight:600}
+  .cp-head{max-width:680px;margin-bottom:26px}
+  .cp-head h2{font-size:clamp(23px,3.2vw,32px);margin-bottom:10px}
+  .cp-head p{color:var(--muted);font-size:15px}
+  .item-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 20px;transition:transform .12s,box-shadow .12s,border-color .12s}
+  .item:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,42,84,.12);border-color:var(--brand)}
+  .item .ic{width:50px;height:50px;border-radius:12px;background:linear-gradient(160deg,var(--tint),var(--soft));display:grid;place-items:center;margin-bottom:15px}
+  .item .ic svg{width:26px;height:26px;stroke:var(--brand);stroke-width:1.6;fill:none}
+  .item h3{font-size:16px;margin-bottom:6px}
+  .item p{font-size:13px;color:var(--muted);line-height:1.5}
+  .cp-cta{margin-top:28px;background:#0d2a54;border-radius:18px;padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}
+  .cp-cta h3{color:#fff;font-size:19px;margin-bottom:5px}
+  .cp-cta p{color:rgba(255,255,255,.75);font-size:14px}
+  .cp-cta .btn{background:#e3b85a;color:#20170a;font-family:var(--fd);font-weight:700;font-size:14.5px;padding:13px 22px;border-radius:10px;display:inline-flex;align-items:center;gap:9px;white-space:nowrap}
+  .cp-cta .btn svg{width:17px;height:17px;stroke:currentColor;stroke-width:2;fill:none}
+  .soon{background:var(--surface);border:1px dashed var(--line);border-radius:16px;padding:46px 24px;text-align:center;color:var(--muted)}
+  .soon b{display:block;font-family:var(--fd);color:var(--ink);font-size:17px;margin-bottom:6px}
+  @media (max-width:860px){.item-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.item-grid{grid-template-columns:1fr}.cp-cta{flex-direction:column;align-items:flex-start}}
+</style>
+<!-- Halaman Produk (katalog) -->
+<style>
+  #produk-detail{padding-top:0}
+  .kat-hero{position:relative;overflow:hidden;min-height:400px;display:flex;align-items:center;margin-bottom:26px;background:var(--navy)}
+  .kat-hero .kh-back{position:absolute;top:18px;left:0;right:0;z-index:4}
+  .kat-hero .kh-back .backhome{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);margin-bottom:0}
+  .kat-hero .kh-back .backhome:hover{background:rgba(255,255,255,.26);border-color:rgba(255,255,255,.7);color:#fff}
+  .kat-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .kat-hero .kov{position:absolute;inset:0;background:linear-gradient(100deg,rgba(13,42,84,.92),rgba(13,42,84,.72) 40%,rgba(13,42,84,.32) 72%,rgba(13,42,84,.06))}
+  .kat-hero .kin{position:relative;width:100%;padding-block:46px}
+  .kat-hero .klbl{font-family:var(--fd);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#e6bd63;margin-bottom:10px;display:inline-flex;gap:8px;align-items:center}
+  .kat-hero .klbl::before{content:"";width:22px;height:2px;background:#e6bd63}
+  .kat-hero h2{font-family:var(--fd);font-size:clamp(26px,3.6vw,40px);color:#fff;line-height:1.1;margin-bottom:10px}
+  .kat-hero h2 em{color:#9cc0ee;font-style:normal}
+  .kat-hero p{color:rgba(255,255,255,.9);font-size:15px;max-width:460px}
+  .kat-tool{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;flex-wrap:wrap;gap:12px}
+  .kat-tool .kcount{font-size:14px;color:var(--muted)}
+  .kat-tool .kcount b{color:var(--ink)}
+  .kat-sort{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
+  .kat-sort select{font-family:var(--fb);font-size:13.5px;border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:#fff;color:var(--ink);cursor:pointer}
+  .kat-layout{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:start}
+  .kat-side{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;position:sticky;top:84px}
+  .kat-side h4{font-family:var(--fd);font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:12px}
+  .kat-catl a{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:9px;font-size:14px;color:var(--ink);margin-bottom:3px;cursor:pointer}
+  .kat-catl a .kc{font-size:11.5px;color:var(--muted);background:var(--tint);border-radius:20px;padding:2px 8px}
+  .kat-catl a:hover{background:var(--tint)}
+  .kat-catl a.on{background:var(--soft);color:var(--brand);font-weight:600}
+  .kat-catl a.on .kc{background:#fff;color:var(--brand)}
+  .kat-help{margin-top:16px;background:linear-gradient(160deg,#143a74,#0d2a54);border-radius:14px;padding:18px;color:#fff}
+  .kat-help b{font-family:var(--fd);display:block;margin-bottom:6px}
+  .kat-help p{font-size:12.5px;color:rgba(255,255,255,.82);margin-bottom:12px}
+  .kat-help a{display:inline-block;background:#e3b85a;color:#20170a;font-family:var(--fd);font-weight:700;font-size:13px;padding:9px 14px;border-radius:9px;cursor:pointer}
+  /* ===== [PRODUK-BARU 1/4] CSS KARTU, FILTER, MODAL & BAR RFQ — MULAI ===== */
+  .kat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  /* Pill filter pengadaan */
+  .kat-right{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .pk-pills{display:flex;gap:8px;flex-wrap:wrap}
+  .pk-pill{font-family:var(--fb);font-size:13px;font-weight:600;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+  .pk-pill:hover{border-color:var(--brand);color:var(--brand)}
+  .pk-pill.on{background:var(--navy);border-color:var(--navy);color:#fff}
+  /* Kartu produk */
+  .pc{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .12s,box-shadow .12s,border-color .12s;cursor:pointer;display:flex;flex-direction:column}
+  .pc[hidden]{display:none}
+  .pc:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,42,84,.12);border-color:var(--brand)}
+  .pc .ph{position:relative;height:168px;overflow:hidden;background:var(--tint)}
+  .pc .ph img{width:100%;height:100%;object-fit:cover}
+  .pk-badges{position:absolute;top:10px;left:10px;right:10px;display:flex;flex-wrap:wrap;gap:6px}
+  .pk-badge{font-family:var(--fd);font-size:11px;font-weight:700;line-height:1;padding:6px 9px;border-radius:7px;box-shadow:0 2px 8px rgba(13,42,84,.18)}
+  .pk-badge.ekat{background:#0d2a54;color:#fff}
+  .pk-badge.tkdn{background:#e3b85a;color:#20170a}
+  .pk-badge.stok{background:#fff;color:#1b5fc4}
+  .pk-badge.inden{background:#fff;color:#55687e}
+  .pc .bd{padding:15px 16px 17px;display:flex;flex-direction:column;flex:1}
+  .pk-cat{font-family:var(--fd);font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--brand)}
+  .pk-kode{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;line-height:1.55;color:var(--muted);margin-top:5px;overflow-wrap:anywhere}
+  .pk-kode span{display:block}
+  .pc h3{font-size:15px;margin:9px 0 6px;color:var(--ink)}
+  .pc .d{font-size:12.5px;color:var(--muted);line-height:1.5}
+  .pk-poin{list-style:none;margin:10px 0 15px;padding:0;font-size:12.5px;line-height:1.45;color:var(--ink)}
+  .pk-poin li{position:relative;padding-left:15px;margin-bottom:4px}
+  .pk-poin li::before{content:"";position:absolute;left:1px;top:.5em;width:6px;height:6px;border-radius:2px;background:#c79a3b}
+  .pk-aksi{display:flex;gap:8px;margin-top:auto}
+  .pk-btn{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-family:var(--fd);font-weight:700;font-size:12.5px;line-height:1.2;padding:11px 6px;border-radius:9px;border:1.5px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+  .pk-btn:hover{background:#143a74;border-color:#143a74}
+  .pk-btn.out{background:var(--surface);color:var(--brand);border-color:var(--line)}
+  .pk-btn.out:hover{border-color:var(--brand)}
+  .pk-btn.sudah{background:var(--soft);border-color:var(--soft);color:var(--brand)}
+  .pk-btn.sudah:hover{border-color:var(--brand)}
+  .pk-pill:focus-visible,.pk-btn:focus-visible,.rfq-bar button:focus-visible,.spek .x:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+  .kat-empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px;background:var(--surface);border:1px dashed var(--line);border-radius:14px}
+  .kat-empty[hidden]{display:none}
+  .kat-empty .pk-btn{margin-top:14px;padding:11px 18px}
+  /* Modal spesifikasi */
+  .spek-ov{position:fixed;inset:0;background:rgba(10,24,45,.55);display:grid;place-items:center;padding:20px;z-index:320}
+  .spek-ov[hidden]{display:none}
+  .spek{position:relative;background:var(--surface);border-radius:18px;width:100%;max-width:940px;max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);display:flex;flex-direction:column;box-shadow:0 30px 70px rgba(13,42,84,.3);overflow:hidden}
+  .spek-hd{padding:24px 64px 16px 26px;border-bottom:1px solid var(--line)}
+  .spek-hd h3{font-size:20px;margin-top:5px}
+  .spek .x{position:absolute;top:16px;right:16px;width:36px;height:36px;border:0;background:var(--tint);border-radius:9px;color:var(--muted);font-size:20px;line-height:1;cursor:pointer}
+  .spek .x:hover{background:var(--soft);color:var(--ink)}
+  .spek-bd{padding:6px 26px 16px;overflow-y:auto}
+  .spek-dua{display:grid;grid-template-columns:350px minmax(0,1fr);flex:1 1 auto;min-height:0;overflow:hidden}
+  .spek-kiri{padding:22px 0 22px 26px;overflow-y:auto}
+  .spek-foto{position:relative;height:250px;border-radius:14px;overflow:hidden;background:var(--tint)}
+  .spek-foto img{width:100%;height:100%;object-fit:cover;display:block}
+  .spek-kiri p{font-size:14px;color:var(--muted);margin-top:16px}
+  .spek-kiri .pk-poin{font-size:13.5px;margin-bottom:12px}
+  @media (max-width:760px){
+    .spek-dua{display:block;overflow-y:auto}
+    .spek-kiri{padding:16px 18px 0;overflow:visible}
+    .spek-foto{height:180px}
+    .spek .spek-bd{overflow:visible}
+  }
+  .spek table{width:100%;border-collapse:collapse;font-size:13.5px}
+  .spek th,.spek td{text-align:left;vertical-align:top;padding:10px 0;border-bottom:1px solid var(--line)}
+  .spek th{width:40%;padding-right:14px;font-weight:600;color:var(--muted)}
+  .spek-note{font-size:12px;color:var(--muted);margin-top:12px}
+  .spek tr.grup th{width:auto;padding:16px 0 8px;font-family:var(--fd);font-weight:700;font-size:13.5px;color:var(--brand)}
+  .spek-ft .pdf{flex:1 0 100%}
+  @media (max-width:360px){.spek .spek-ft .pdf{font-size:12.5px;gap:5px}}
+  .spek-ft .pdf svg{width:17px;height:17px;stroke:currentColor;stroke-width:2;fill:none}
+  @media (max-width:760px){.spek-ft .pdf{order:-1}}
+  @media (min-width:761px){.spek .spek-ft .pdf{flex:1 1 auto}}
+  @media (min-width:761px) and (max-height:700px){.spek-foto{height:215px}}
+  .spek-ft{display:flex;flex-wrap:wrap;gap:10px;padding:16px 26px;border-top:1px solid var(--line)}
+  .spek-ft .pk-btn{font-size:14px;padding:13px 10px}
+  /* Bar melayang Daftar RFQ (di atas label CONTOH / DEMO) */
+  .rfq-bar{position:fixed;right:12px;bottom:52px;z-index:210;width:330px;max-width:calc(100vw - 24px);background:#0d2a54;color:#fff;border:1px solid rgba(230,189,99,.4);border-radius:16px;box-shadow:0 18px 44px rgba(6,16,32,.35);padding:14px}
+  .rfq-bar[hidden]{display:none}
+  .rfq-bar button{font-family:var(--fd);cursor:pointer}
+  .rfq-top{display:flex;align-items:center;gap:11px;width:100%;background:none;border:0;color:#fff;text-align:left;padding:0}
+  .rfq-top .jml{flex:0 0 auto;min-width:34px;height:34px;padding:0 8px;border-radius:9px;background:rgba(230,189,99,.2);color:#eec478;font-weight:800;font-size:15px;display:grid;place-items:center}
+  .rfq-top b{flex:1;font-size:14px}
+  .rfq-top small{font-family:var(--fb);font-size:12.5px;color:#c6d6ec}
+  .rfq-list{list-style:none;margin:12px 0 0;padding:0;max-height:190px;overflow-y:auto}
+  .rfq-list[hidden]{display:none}
+  .rfq-list li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.12);font-size:13px;line-height:1.35}
+  .rfq-list li div{flex:1;min-width:0}
+  .rfq-list code{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;color:#9fb6d2}
+  .rfq-list button{flex:0 0 auto;width:30px;height:30px;border:0;border-radius:8px;background:rgba(255,255,255,.1);color:#fff;font-size:16px;line-height:1}
+  .rfq-list button:hover{background:rgba(255,255,255,.22)}
+  .rfq-go{display:block;width:100%;margin-top:12px;background:#e3b85a;color:#20170a;border:0;border-radius:10px;padding:12px;font-weight:700;font-size:14px}
+  .rfq-go:hover{background:#d8a942}
+  #produk-detail.ada-rfq{padding-bottom:180px}
+  @media (max-width:1120px){.kat-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:980px){.kat-layout{grid-template-columns:1fr}.kat-side{position:static}}
+  @media (max-width:560px){.kat-grid{grid-template-columns:1fr}.pc .ph{height:190px}.pk-pill{padding:10px 14px}.spek-hd{padding:20px 60px 14px 18px}.spek-bd{padding:4px 18px 14px}.spek-ft{padding:14px 18px}}
+  /* ===== [PRODUK-BARU 1/4] CSS — SELESAI ===== */
+</style>
+<section class="pdetail" id="produk-detail" hidden>
+  <div class="kat-hero">
+    <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&amp;fit=crop&amp;w=1800&amp;h=800&amp;q=75" alt="Laboratorium dengan deretan instrumen analisis" loading="lazy">
+    <div class="kov"></div>
+    <div class="kh-back"><div class="wrap"><button type="button" class="backhome" id="backhome"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg> Kembali ke Beranda</button></div></div>
+    <div class="wrap kin">
+      <span class="klbl">Produk</span>
+      <h2>Produk <em>Laboratorium</em></h2>
+      <p>Instrumen, alat ukur, glassware, reagen, dan consumable untuk setiap kebutuhan pengujian.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <!-- ===== [PRODUK-BARU 2/4] HTML FILTER, GRID, MODAL & BAR RFQ — MULAI ===== -->
+    <div class="kat-tool">
+      <div class="kcount" aria-live="polite">Menampilkan <b id="katCount">8</b> produk<span id="katCari"></span></div>
+      <div class="kat-right">
+        <div class="pk-pills" id="pkPills" role="group" aria-label="Filter pengadaan">
+          <button type="button" class="pk-pill on" data-tag="all" aria-pressed="true">Semua</button>
+          <button type="button" class="pk-pill" data-tag="ekatalog" aria-pressed="false">e-Katalog LKPP</button>
+          <button type="button" class="pk-pill" data-tag="tkdn" aria-pressed="false">TKDN / AKD</button>
+          <button type="button" class="pk-pill" data-tag="ready" aria-pressed="false">Ready Stock</button>
+        </div>
+        <div class="kat-sort"><label for="katSort">Urutkan:</label> <select id="katSort"><option value="pop">Terpopuler</option><option value="az">Nama A–Z</option></select></div>
+      </div>
+    </div>
+    <div class="kat-layout">
+      <aside class="kat-side">
+        <h4>Kategori</h4>
+        <div class="kat-catl" id="katCatl">
+          <a data-cat="all" class="on">Semua Produk <span class="kc">8</span></a>
+          <a data-cat="instrumen">Instrumen <span class="kc">4</span></a>
+          <a data-cat="glassware">Glassware <span class="kc">1</span></a>
+          <a data-cat="reagen">Reagen &amp; Kimia <span class="kc">1</span></a>
+          <a data-cat="alatukur">Alat Ukur <span class="kc">1</span></a>
+          <a data-cat="consumable">Consumable <span class="kc">1</span></a>
+        </div>
+        <div class="kat-help">
+          <b>Tidak menemukan?</b>
+          <p>Kirim daftar kebutuhan Anda, tim kami bantu carikan.</p>
+          <a class="kat-kontak">Konsultasi &rsaquo;</a>
+        </div>
+      </aside>
+      <!-- Kartu dibuat otomatis dari daftar PRODUK di bagian [PRODUK-BARU 3/4] -->
+      <div class="kat-grid" id="katGrid">
+        <div class="kat-empty" id="katEmpty" hidden>Belum ada produk yang cocok dengan filter ini.<br><button type="button" class="pk-btn" id="katReset">Tampilkan semua produk</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal spesifikasi teknis -->
+  <div class="spek-ov" id="spekModal" hidden>
+    <div class="spek" role="dialog" aria-modal="true" aria-labelledby="spekNama">
+      <button type="button" class="x" id="spekX" aria-label="Tutup">&times;</button>
+      <div class="spek-hd"><div class="pk-cat" id="spekCat"></div><h3 id="spekNama"></h3></div>
+      <div class="spek-dua" id="spekDua">
+      <!-- Kolom kiri: foto + ringkasan, diisi otomatis dari daftar PRODUK -->
+      <div class="spek-kiri"><div class="spek-foto"><img id="spekFoto" src="data:," alt=""><div class="pk-badges" id="spekBadge"></div></div><p id="spekDesk"></p><ul class="pk-poin" id="spekPoin"></ul><div class="pk-kode" id="spekKode"></div></div>
+      <div class="spek-bd" tabindex="0" role="region" aria-label="Tabel spesifikasi"><table><tbody id="spekIsi"></tbody></table><p class="spek-note">Data contoh. Ganti dengan spesifikasi dan nomor dokumen resmi dari prinsipal.</p></div>
+      </div>
+      <div class="spek-ft"><button type="button" class="pk-btn out pdf" id="spekPdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span>Unduh Brosur &amp; Dokumen (PDF)</span></button><button type="button" class="pk-btn out" id="spekTutup">Tutup</button><button type="button" class="pk-btn" id="spekRfq"></button></div>
+    </div>
+  </div>
+
+  <!-- Pop-up simulasi unduh PDF (gaya sama dengan pop-up prototipe) -->
+  <div class="pmodal-ov" id="pdfModal" style="z-index:330" hidden>
+    <div class="pmodal" role="dialog" aria-modal="true" aria-labelledby="pdfJudul" aria-describedby="pdfTeks">
+      <button type="button" class="x" id="pdfX" aria-label="Tutup">&times;</button>
+      <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></div>
+      <h3 id="pdfJudul">Simulasi demo</h3>
+      <p id="pdfTeks">File PDF asli belum dipasang. Nanti tombol ini akan mengunduh brosur dan dokumen resmi dari produk yang dipilih.</p>
+      <button type="button" class="btn-back" id="pdfBack">Kembali ke detail produk</button>
+    </div>
+  </div>
+
+  <!-- Bar melayang Daftar RFQ -->
+  <div class="rfq-bar" id="rfqBar" role="region" aria-label="Daftar RFQ" hidden>
+    <button type="button" class="rfq-top" id="rfqToggle" aria-expanded="false" aria-controls="rfqList"><span class="jml tnum" id="rfqJml">0</span><b>Produk di Daftar RFQ</b><small id="rfqLihat">Lihat</small></button>
+    <ul class="rfq-list" id="rfqList" hidden></ul>
+    <button type="button" class="rfq-go" id="rfqGo">Lanjutkan ke Form RFQ</button>
+  </div>
+  <!-- ===== [PRODUK-BARU 2/4] HTML — SELESAI ===== -->
+</section>
+
+<!-- Detail layanan (halaman penuh + tab) -->
+<style>
+  /* [LAYANAN] isi tab layanan */
+  .ly-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:start}
+  .ly-jdl{font-size:17px;margin-bottom:18px}
+  .ly-step{list-style:none;margin:0;padding:0}
+  .ly-step li{position:relative;display:flex;gap:16px;padding-bottom:24px}
+  .ly-step li:last-child{padding-bottom:0}
+  .ly-step li:not(:last-child)::before{content:"";position:absolute;left:19px;top:40px;bottom:0;width:2px;background:var(--line)}
+  .ly-step .n{flex:0 0 auto;width:40px;height:40px;border-radius:11px;background:linear-gradient(160deg,#143a74,#0d2a54);color:#e3b85a;font-family:var(--fd);font-weight:800;font-size:16px;display:grid;place-items:center}
+  .ly-step h4{font-size:16px;margin:3px 0 5px}
+  .ly-step p{font-size:14px;color:var(--muted)}
+  .ly-dok{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .ly-dok h3{font-size:17px;line-height:1.3;padding:18px 22px;background:var(--soft);color:var(--ink)}
+  .ly-dok ul{list-style:none;margin:0;padding:4px 22px 8px}
+  .ly-dok li{display:flex;gap:13px;padding:14px 0}
+  .ly-dok li+li{border-top:1px solid var(--line)}
+  .ly-dok svg{flex:0 0 auto;width:22px;height:22px;margin-top:1px;stroke:var(--brand);stroke-width:1.7;fill:none}
+  .ly-dok b{display:block;font-family:var(--fd);font-size:14.5px;line-height:1.35}
+  .ly-dok span{display:block;line-height:1.5;margin-top:2px;font-size:13px;color:var(--muted)}
+  /* Pilihan layanan: tombol 3D dengan tepi bawah. Aktif = emas dan tampak sudah ditekan */
+  #layanan-detail{padding-top:0}
+  #layanan-detail .kin{padding-bottom:112px}
+  .ly-bar{position:absolute;left:0;right:0;bottom:22px;z-index:3}
+  .ly-bar .tabbar{gap:12px;margin:0;border:0;overflow:visible}
+  .ly-bar .tab{border:0;border-radius:11px;padding:14px 20px;background:#f4f8fd;color:#0d2a54;box-shadow:0 4px 0 #a9bfdb,0 9px 16px rgba(6,16,32,.3);transition:transform .15s,box-shadow .15s,background .15s}
+  .ly-bar .tab:hover{background:#fff;color:#0d2a54;transform:translateY(-2px);box-shadow:0 6px 0 #a9bfdb,0 14px 22px rgba(6,16,32,.34)}
+  .ly-bar .tab.active,.ly-bar .tab:active{transform:translateY(3px);box-shadow:0 1px 0 #a9bfdb,0 3px 8px rgba(6,16,32,.3)}
+  .ly-bar .tab.active{background:#e6bd63;color:#20170a;font-weight:700;box-shadow:0 1px 0 #a97f2c,0 3px 8px rgba(6,16,32,.3)}
+  .ly-bar .tab:focus-visible{outline:2px solid #fff;outline-offset:3px}
+  @media (max-width:900px){
+    #layanan-detail .kin{padding-top:76px;padding-bottom:146px}
+    .ly-bar .tabbar{display:grid;grid-template-columns:1fr 1fr;gap:12px 9px}
+    .ly-bar .tab{white-space:normal;font-size:13px;line-height:1.25;padding:11px 8px;min-height:46px}
+  }
+  @media (max-width:860px){.ly-grid{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="pdetail" id="layanan-detail" hidden>
+  <!-- [HERO LAYANAN] memakai gaya yang sama dengan hero halaman Produk (.kat-hero) -->
+  <div class="kat-hero">
+    <img src="https://images.unsplash.com/photo-1616996691748-3f5f78093ab0?auto=format&amp;fit=crop&amp;w=1600&amp;h=800&amp;q=75" alt="Ruang laboratorium dengan lemari asam" loading="lazy">
+    <div class="kov"></div>
+    <div class="kh-back"><div class="wrap"><button type="button" class="backhome" id="backhome-l"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg> Kembali ke Beranda</button></div></div>
+    <div class="wrap kin">
+      <span class="klbl">Layanan</span>
+      <h2>Layanan <em>Kami</em></h2>
+      <p>Dukungan menyeluruh dari pengadaan, instalasi, kalibrasi, hingga purnajual.</p>
+    </div>
+    <div class="ly-bar"><div class="wrap">
+      <div class="tabbar" role="tablist" aria-label="Jenis layanan">
+        <button type="button" class="tab active" data-panel="pengadaan" id="ltab-pengadaan" role="tab" aria-controls="lpanel-pengadaan" aria-selected="true">Pengadaan &amp; Tender</button>
+        <button type="button" class="tab" data-panel="instalasi" id="ltab-instalasi" role="tab" aria-controls="lpanel-instalasi" aria-selected="false">Instalasi &amp; Commissioning</button>
+        <button type="button" class="tab" data-panel="kalibrasi" id="ltab-kalibrasi" role="tab" aria-controls="lpanel-kalibrasi" aria-selected="false">Kalibrasi &amp; Perawatan</button>
+        <button type="button" class="tab" data-panel="pelatihan" id="ltab-pelatihan" role="tab" aria-controls="lpanel-pelatihan" aria-selected="false">Pelatihan &amp; After-Sales</button>
+      </div>
+    </div></div>
+  </div>
+  <div class="wrap">
+    <!-- ===== [LAYANAN] PANEL TAB LAYANAN — MULAI (kiri: tahapan, kanan: dokumen) ===== -->
+    <div class="panel" id="lpanel-pengadaan" role="tabpanel" aria-labelledby="ltab-pengadaan">
+      <div class="cp-head"><h2>Pengadaan &amp; Tender</h2><p>Pendampingan dari analisis kebutuhan sampai alat diterima instansi.</p></div>
+      <div class="ly-grid">
+        <div>
+          <h3 class="ly-jdl">Tahapan Kerja</h3>
+          <ul class="ly-step" role="list">
+            <li><span class="n">01</span><div><h4>Analisis Kebutuhan</h4><p>Memetakan kebutuhan unit, anggaran, dan persyaratan teknis.</p></div></li>
+            <li><span class="n">02</span><div><h4>Penyusunan Spesifikasi</h4><p>Menyiapkan spesifikasi, izin edar, TKDN, dan data harga.</p></div></li>
+            <li><span class="n">03</span><div><h4>Penawaran &amp; e-Purchasing</h4><p>Penawaran resmi melalui e-Katalog, tender, atau pengadaan langsung.</p></div></li>
+            <li><span class="n">04</span><div><h4>Kontrak &amp; Pengiriman</h4><p>Administrasi kontrak dan pengiriman sesuai jadwal.</p></div></li>
+          </ul>
+        </div>
+        <aside class="ly-dok">
+          <h3>Dokumen &amp; Output yang Diterima Instansi</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Bahan Penyusunan KAK &amp; HPS</b><span>Spesifikasi teknis dan data harga sebagai referensi PPK.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Surat Dukungan Prinsipal</b><span>Dukungan resmi dari pabrikan atau pemegang merek.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Sertifikat TKDN &amp; Dokumen Produk</b><span>TKDN, izin edar, CoO, CoA, atau SDS sesuai jenis produk.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Surat Penawaran Harga</b><span>Rincian harga, masa berlaku, dan syarat pengiriman.</span></div></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+    <div class="panel" id="lpanel-instalasi" role="tabpanel" aria-labelledby="ltab-instalasi" hidden style="display:none">
+      <div class="cp-head"><h2>Instalasi &amp; Commissioning</h2><p>Alat dipasang, diuji, dan diserahkan dalam kondisi siap pakai.</p></div>
+      <div class="ly-grid">
+        <div>
+          <h3 class="ly-jdl">Tahapan Kerja</h3>
+          <ul class="ly-step" role="list">
+            <li><span class="n">01</span><div><h4>Survei Pra-Instalasi</h4><p>Mengecek ruang, listrik, grounding, dan saluran gas.</p></div></li>
+            <li><span class="n">02</span><div><h4>Pemasangan Alat</h4><p>Instalasi oleh teknisi sesuai panduan pabrikan.</p></div></li>
+            <li><span class="n">03</span><div><h4>Uji Fungsi &amp; Keselamatan</h4><p>Uji kinerja dan keselamatan listrik sebelum dipakai.</p></div></li>
+            <li><span class="n">04</span><div><h4>Serah Terima</h4><p>Pemeriksaan bersama dan penyerahan kelengkapan alat.</p></div></li>
+          </ul>
+        </div>
+        <aside class="ly-dok">
+          <h3>Dokumen &amp; Output yang Diterima Instansi</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Laporan Survei Pra-Instalasi</b><span>Kondisi ruang dan daftar kesiapan yang perlu dipenuhi.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Berita Acara Instalasi</b><span>Bukti pemasangan lengkap dengan nomor seri alat.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Berita Acara Uji Fungsi</b><span>Hasil uji kinerja yang ditandatangani kedua pihak.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>BAST &amp; Kartu Garansi</b><span>Dokumen serah terima dan masa garansi resmi.</span></div></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+    <div class="panel" id="lpanel-kalibrasi" role="tabpanel" aria-labelledby="ltab-kalibrasi" hidden style="display:none">
+      <div class="cp-head"><h2>Kalibrasi &amp; Perawatan</h2><p>Menjaga alat tetap akurat, aman, dan siap saat dibutuhkan.</p></div>
+      <div class="ly-grid">
+        <div>
+          <h3 class="ly-jdl">Tahapan Kerja</h3>
+          <ul class="ly-step" role="list">
+            <li><span class="n">01</span><div><h4>Inventarisasi Alat</h4><p>Mendata alat, nomor seri, dan status kalibrasi terakhir.</p></div></li>
+            <li><span class="n">02</span><div><h4>Pengujian &amp; Kalibrasi</h4><p>Dilakukan bersama laboratorium kalibrasi terakreditasi.</p></div></li>
+            <li><span class="n">03</span><div><h4>Pelabelan &amp; Pelaporan</h4><p>Pemasangan label dan penyampaian hasil tiap alat.</p></div></li>
+            <li><span class="n">04</span><div><h4>Perawatan Preventif</h4><p>Pemeriksaan berkala dan perbaikan sesuai jadwal.</p></div></li>
+          </ul>
+        </div>
+        <aside class="ly-dok">
+          <h3>Dokumen &amp; Output yang Diterima Instansi</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Sertifikat Kalibrasi Tertelusur</b><span>Hasil ukur tiap alat, tertelusur ke satuan SI.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Label Kalibrasi</b><span>Penanda tanggal dan status kelayakan pada alat.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Laporan Pemeliharaan</b><span>Temuan, tindakan, dan suku cadang yang diganti.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Jadwal Kalibrasi Tahunan</b><span>Rekap jadwal berikutnya untuk seluruh alat.</span></div></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+    <div class="panel" id="lpanel-pelatihan" role="tabpanel" aria-labelledby="ltab-pelatihan" hidden style="display:none">
+      <div class="cp-head"><h2>Pelatihan &amp; After-Sales</h2><p>Pengguna paham alatnya, teknisi siap saat ada kendala.</p></div>
+      <div class="ly-grid">
+        <div>
+          <h3 class="ly-jdl">Tahapan Kerja</h3>
+          <ul class="ly-step" role="list">
+            <li><span class="n">01</span><div><h4>Pelatihan Pengguna</h4><p>Praktik pengoperasian untuk analis, laboran, dan dosen.</p></div></li>
+            <li><span class="n">02</span><div><h4>Pelatihan Teknisi</h4><p>Perawatan dasar untuk teknisi internal instansi.</p></div></li>
+            <li><span class="n">03</span><div><h4>Evaluasi &amp; Pendampingan</h4><p>Pemantauan pemakaian pada masa awal operasional.</p></div></li>
+            <li><span class="n">04</span><div><h4>Dukungan Purnajual</h4><p>Bantuan teknis, klaim garansi, dan suku cadang.</p></div></li>
+          </ul>
+        </div>
+        <aside class="ly-dok">
+          <h3>Dokumen &amp; Output yang Diterima Instansi</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Sertifikat &amp; Daftar Hadir</b><span>Bukti pelatihan untuk setiap peserta.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>SOP Berbahasa Indonesia</b><span>Panduan singkat pemakaian dan pembersihan alat.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Manual Operasi &amp; Servis</b><span>Buku panduan resmi dari pabrikan.</span></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><div><b>Surat Jaminan Purnajual</b><span>Komitmen layanan dan ketersediaan suku cadang.</span></div></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+    <div class="cp-cta"><div><h3>Butuh pendampingan pengadaan alat lab?</h3><p>Sampaikan kebutuhan instansi Anda, tim kami siap membantu.</p></div><a href="#kontak" class="btn">Konsultasi Sekarang <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <!-- ===== [LAYANAN] PANEL TAB LAYANAN — SELESAI ===== -->
+  </div>
+</section>
+
+<!-- Tentang Kami (halaman penuh, Model A) -->
+<style>
+  .tt-top{display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:start;margin-bottom:44px}
+  .tt-top h2{font-size:clamp(25px,3.4vw,36px);margin-bottom:12px}
+  .tt-subt{color:var(--brand);font-family:var(--fd);font-weight:700;font-size:15px;margin-bottom:16px}
+  .tt-top p{color:#33465c;font-size:14.5px;margin-bottom:12px}
+  .tt-office{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .tt-office .lbl{font-family:var(--fd);font-weight:700;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .tt-office .addr{font-size:14px;color:var(--ink);line-height:1.6;margin-bottom:12px}
+  .tt-office a{color:var(--brand);font-size:13.5px;font-weight:600}
+  .tt-visi{background:#0d2a54;border-radius:20px;padding:34px;color:#fff;margin-bottom:42px;position:relative;overflow:hidden}
+  .tt-visi::after{content:"";position:absolute;right:-40px;bottom:-40px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(199,154,59,.35),transparent 70%)}
+  .tt-visi .lbl{font-family:var(--fd);font-weight:800;font-size:12px;letter-spacing:.12em;color:#c79a3b;margin-bottom:12px}
+  .tt-visi p{font-family:var(--fd);font-weight:700;font-size:clamp(18px,2.3vw,23px);line-height:1.45;max-width:800px}
+  .tt-sech{text-align:center;margin-bottom:24px;display:flex;flex-direction:column;align-items:center}
+  .tt-sech h2{font-size:25px;margin-top:4px}
+  .tt-misi{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:46px}
+  .tt-mcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px 22px}
+  .tt-mcard .n{font-family:var(--fd);font-weight:800;font-size:30px;color:var(--brand);line-height:1;margin-bottom:12px}
+  .tt-mcard p{font-size:14px;color:#33465c}
+  .tt-keu{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .tt-kcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 20px}
+  .tt-kcard .ic{width:46px;height:46px;border-radius:12px;background:linear-gradient(160deg,#143a74,#0d2a54);display:grid;place-items:center;margin-bottom:14px}
+  .tt-kcard .ic svg{width:22px;height:22px;stroke:#c79a3b;stroke-width:1.8;fill:none}
+  .tt-kcard h3{font-size:15px;margin-bottom:6px}
+  .tt-kcard p{font-size:12.5px;color:var(--muted)}
+  .tt-patuh{margin-bottom:44px}
+  .tt-patuh .tt-kcard{display:flex;flex-direction:column}
+  .tt-patuh .no{margin-top:auto;padding-top:14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;color:var(--muted)}
+  @media (max-width:480px){.tt-patuh{grid-template-columns:1fr!important}}
+  @media (max-width:860px){.tt-top,.tt-misi,.tt-keu{grid-template-columns:1fr}.tt-keu{grid-template-columns:1fr 1fr}}
+</style>
+<section class="pdetail" id="tentang-detail" hidden>
+  <div class="wrap">
+    <button type="button" class="backhome" id="backhome-t"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg> Kembali ke Beranda</button>
+    <div class="pagebanner">
+      <img src="https://images.unsplash.com/photo-1783454975251-8baeadeb91f7?auto=format&amp;fit=crop&amp;w=1600&amp;h=500&amp;q=75&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.57" alt="Meja laboratorium dengan alat gelas dan pemanas" loading="lazy">
+      <div class="pb-ov"></div>
+      <div class="pb-in">
+        <div class="pb-lbl">Tentang Kami</div>
+        <h2>Nama Perusahaan Anda</h2>
+        <p>Solusi Alat Laboratorium, Reagen &amp; Pengadaan</p>
+      </div>
+    </div>
+    <div class="tt-top">
+      <div>
+        <p>Kami adalah mitra terpercaya untuk peralatan laboratorium dan reagen, siap mendampingi setiap pengujian Anda dengan cepat dan tepat.</p>
+        <p>Kami melayani laboratorium pengujian, industri, rumah sakit, universitas, serta instansi pemerintah — mulai dari pemilihan produk, pengadaan, instalasi, pelatihan operator, hingga kalibrasi berkala.</p>
+      </div>
+      <div class="tt-office">
+        <div class="lbl">Kantor Kami</div>
+        <div class="addr">Alamat kantor Anda di sini,<br>Kota, Provinsi — Kode Pos<br><span style="color:var(--muted)">(contoh — bisa diganti)</span></div>
+        <a href="#kontak">Lihat lokasi &amp; kontak &rsaquo;</a>
+      </div>
+    </div>
+    <!-- ===== [LEGALITAS] KARTU KEPATUHAN — ganti nomor contoh dengan nomor resmi ===== -->
+    <div class="tt-sech"><span class="kick">Legalitas &amp; Kepatuhan</span><h2>Siap untuk pengadaan alat laboratorium</h2></div>
+    <div class="tt-keu tt-patuh">
+      <div class="tt-kcard"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/><path d="M8.5 11.5l2.5 2.5 4.5-5"/></svg></div><h3>NIB &amp; Izin Usaha</h3><p>Terdaftar untuk perdagangan besar alat laboratorium.</p><div class="no">NIB: xxxxxxxxxxxxx (contoh)</div></div>
+      <div class="tt-kcard"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8M9.5 9l2 2 3-3.5"/></svg></div><h3>IDAK &amp; CDAKB Kemenkes</h3><p>Untuk produk lab yang termasuk kategori alat kesehatan.</p><div class="no">No. IDAK: xxxxxxxx (contoh)</div></div>
+      <div class="tt-kcard"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h6M7 12h10"/></svg></div><h3>Tayang di e-Katalog LKPP</h3><p>Produk tayang untuk e-purchasing instansi pemerintah.</p><div class="no">ID Penyedia: xxxxxx (contoh)</div></div>
+      <div class="tt-kcard"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h3>ISO 9001 &amp; ISO/IEC 17025</h3><p>ISO 9001 untuk manajemen mutu, ISO/IEC 17025 untuk laboratorium kalibrasi.</p><div class="no">No. Sertifikat: xxxxxx (contoh)</div></div>
+    </div>
+    <div class="tt-visi">
+      <div class="lbl">VISI KAMI</div>
+      <p>Menjadi mitra terpercaya bagi laboratorium dan industri Indonesia dalam menghadirkan hasil pengujian yang akurat dan dapat dipertanggungjawabkan.</p>
+    </div>
+    <div class="tt-sech"><span class="kick">Misi Kami</span><h2>Komitmen kami kepada pelanggan</h2></div>
+    <div class="tt-misi">
+      <div class="tt-mcard"><div class="n">01</div><p>Menyediakan produk berkualitas dengan dokumen pendukung yang lengkap.</p></div>
+      <div class="tt-mcard"><div class="n">02</div><p>Memberikan pendampingan teknis dari pemilihan produk sampai purnajual.</p></div>
+      <div class="tt-mcard"><div class="n">03</div><p>Merespons setiap kebutuhan pelanggan dengan cepat, jujur, dan profesional.</p></div>
+    </div>
+    <div class="tt-sech"><span class="kick">Keunggulan</span><h2>Mengapa memilih kami</h2></div>
+    <div class="tt-keu">
+      <div class="tt-kcard"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></div><h3>Satu pintu</h3><p>Produk &amp; layanan lengkap dari satu mitra.</p></div>
+      <div class="tt-kcard"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h4"/></svg></div><h3>Dokumen lengkap</h3><p>Brosur, SDS, CoA &amp; surat dukungan untuk pengadaan.</p></div>
+      <div class="tt-kcard"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div><h3>Purnajual nyata</h3><p>Instalasi, training, kalibrasi &amp; maintenance.</p></div>
+      <div class="tt-kcard"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 4l9 4-9 4-9-4z"/><path d="M6 10v4c0 2 3 3 6 3s6-1 6-3v-4"/></svg></div><h3>Tim paham metode</h3><p>Sales &amp; teknisi yang memahami standar uji.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Popup prototipe -->
+<style>
+  .pmodal-ov{position:fixed;inset:0;background:rgba(10,24,45,.55);display:grid;place-items:center;padding:20px;z-index:330}
+  .pmodal-ov[hidden]{display:none}
+  .pmodal{background:var(--surface);border-radius:18px;max-width:430px;width:100%;padding:30px 28px 26px;box-shadow:0 30px 70px rgba(13,42,84,.3);text-align:center;position:relative}
+  .pmodal .x{position:absolute;top:14px;right:16px;width:30px;height:30px;border:0;background:var(--tint);border-radius:8px;color:var(--muted);font-size:18px;line-height:1;cursor:pointer}
+  .pmodal .x:hover{background:var(--soft);color:var(--ink)}
+  .pmodal .ic{width:58px;height:58px;border-radius:15px;background:linear-gradient(160deg,#143a74,#0d2a54);display:grid;place-items:center;margin:0 auto 16px}
+  .pmodal .ic svg{width:28px;height:28px;stroke:#e3b85a;stroke-width:1.8;fill:none}
+  .pmodal h3{font-family:var(--fd);font-size:20px;color:var(--ink);margin-bottom:10px}
+  .pmodal p{font-size:14px;color:var(--muted);line-height:1.6;margin-bottom:22px}
+  .pmodal .btn-back{font-family:var(--fd);font-weight:700;font-size:14px;padding:12px 22px;border-radius:10px;cursor:pointer;border:0;background:#0d2a54;color:#fff}
+  .pmodal .btn-back:hover{background:#11336a}
+  .item,.cat{cursor:pointer}
+</style>
+<div class="pmodal-ov" id="pmodal" hidden>
+  <div class="pmodal" role="dialog" aria-modal="true" aria-labelledby="pmodal-title">
+    <button type="button" class="x" id="pmodal-x" aria-label="Tutup">&times;</button>
+    <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg></div>
+    <h3 id="pmodal-title">Ini baru prototipe</h3>
+    <p id="pmodal-teks">Tampilan di halaman ini masih contoh. Nanti setiap produk atau layanan bisa punya halaman detail sendiri — lengkap dengan foto, keterangan, dan tombol minta penawaran — yang kami sesuaikan dengan kebutuhan Anda.</p>
+    <button type="button" class="btn-back" id="pmodal-back">Kembali ke menu</button>
+  </div>
+</div>
+
+<!-- [RAPI TEPI] jarak kiri-kanan di HP & tablet; layar lebar tidak berubah -->
+<style>
+  @media (max-width:1220px){
+    .topbar-in,.proof-in,.cta-in{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+    .why-in{width:calc(100% - 40px)}
+  }
+</style>
 <footer>
   <div class="wrap">
     <div class="foot-top">
       <div class="foot-brand">
-        <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#17386b"/><path d="M16 9h8v2h-2v6.2l6.3 10.9A3 3 0 0 1 25.7 33H14.3a3 3 0 0 1-2.6-4.9L18 17.2V11h-2V9z" fill="#fff"/><circle cx="20" cy="26" r="2.3" fill="var(--brand-2)"/></svg>
+        <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#17386b"/><path d="M16 9h8v2h-2v6.2l6.3 10.9A3 3 0 0 1 25.7 33H14.3a3 3 0 0 1-2.6-4.9L18 17.2V11h-2V9z" fill="#e3b85a"/><circle cx="20" cy="26" r="2.3" fill="#fff"/></svg>
         <div><b>Nama Perusahaan Anda</b><small>Together for a Smarter Laboratory</small></div>
       </div>
       <div class="news">
-        <input type="email" placeholder="Masukkan email Anda…" aria-label="Email newsletter">
+        <input type="email" id="subEmail" required placeholder="Masukkan email Anda…" aria-label="Email newsletter">
         <button type="button" id="subBtn">Daftar</button>
       </div>
     </div>
     <div class="foot-bot">
       <span>© <span id="yr"></span> Nama Perusahaan Anda · Contoh company profile</span>
       <div class="foot-soc">
-        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M11 9l4 3-4 3z"/></svg></a>
-        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.1M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
-        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+        <a href="#" data-info="sosmed" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M11 9l4 3-4 3z"/></svg></a>
+        <a href="#" data-info="sosmed" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.1M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
+        <a href="#" data-info="sosmed" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
       </div>
     </div>
   </div>
@@ -470,15 +1076,328 @@
 
 <script>
   var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  var home=document.getElementById('home-view'),produkView=document.getElementById('produk-detail'),layananView=document.getElementById('layanan-detail'),tentangView=document.getElementById('tentang-detail');
+  function hideAll(){produkView.hidden=true;layananView.hidden=true;tentangView.hidden=true;}
+  function goHome(){hideAll();home.hidden=false;}
+  // RIWAYAT BROWSER: supaya tombol "kembali" berpindah halaman di dalam website, bukan keluar
+  var sedangMundur=false,abaikanMundur=false;
+  if('scrollRestoration' in history)history.scrollRestoration='manual';
+  function simpanPosisi(){try{history.replaceState({y:window.pageYOffset},'',location.href);}catch(x){}}
+  function catat(alamat,ganti){
+    if(sedangMundur)return;
+    try{
+      if(ganti||location.hash===alamat){history.replaceState(history.state,'',alamat);return;}
+      simpanPosisi();history.pushState({y:0},'',alamat);
+    }catch(x){}
+  }
+  function goProduk(cat){catat('#/produk'+(cat&&cat!=='all'?'/'+cat:''));hideAll();home.hidden=true;produkView.hidden=false;keAtas(0);filterProduk(cat||'all');}
+  function keAtas(y){window.scrollTo({top:y||0,behavior:'instant'});}
+  var kontakLink=menu.querySelector('a[href="#kontak"]');
+  function goKontak(){catat('#kontak');hideAll();home.hidden=false;setActiveNav(kontakLink);var k=document.getElementById('kontak');if(k)k.scrollIntoView();}
+  function goLayanan(panel){catat('#/layanan'+(panel?'/'+panel:''));hideAll();home.hidden=true;layananView.hidden=false;if(panel)showLpanel(panel);keAtas(0);}
+  function goTentang(){catat('#/tentang');hideAll();home.hidden=true;tentangView.hidden=false;keAtas(0);}
+  var navItems=[],berandaLink=menu.querySelector('a[href="#top"]');
+  menu.querySelectorAll(':scope>a').forEach(function(x){navItems.push(x)});
+  menu.querySelectorAll('.drop>button').forEach(function(x){navItems.push(x)});
+  function setActiveNav(el){for(var i=0;i<navItems.length;i++)navItems[i].classList.remove('active');if(el&&navItems.indexOf(el)>=0)el.classList.add('active');}
   burger.addEventListener('click',function(){menu.classList.toggle('open')});
-  menu.addEventListener('click',function(e){if(e.target.tagName==='A')menu.classList.remove('open')});
+  menu.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&menu.contains(a)){var drop=a.closest('.drop');setActiveNav(drop?drop.querySelector('button'):a);menu.classList.remove('open');var od=menu.querySelectorAll('.drop.open');for(var i=0;i<od.length;i++)od[i].classList.remove('open')}});
+  var dropBtns=menu.querySelectorAll('.drop>button');
+  for(var b=0;b<dropBtns.length;b++){dropBtns[b].addEventListener('click',function(e){
+    e.preventDefault();e.stopPropagation();
+    var drop=this.parentNode,wasOpen=drop.classList.contains('open');
+    var all=menu.querySelectorAll('.drop.open');for(var j=0;j<all.length;j++){if(all[j]!==drop)all[j].classList.remove('open')}
+    drop.classList.toggle('open',!wasOpen);
+    if(!wasOpen&&!window.matchMedia('(max-width:960px)').matches&&!home.hidden){var tgt=this.getAttribute('data-go'),el=tgt&&document.querySelector(tgt);if(el)el.scrollIntoView({behavior:'smooth'});}
+  })}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#"]');
+    if(a){var dc=a.getAttribute('data-cat'),lp=a.getAttribute('data-lpanel'),href=a.getAttribute('href');
+      if(dc){e.preventDefault();hapusCari();tagAktif='all';goProduk(dc);setActiveNav(menu.querySelector('a[data-cat]'));}
+      else if(lp){e.preventDefault();goLayanan(lp);}
+      else if(href==='#tentang-detail'){e.preventDefault();goTentang();setActiveNav(menu.querySelector('a[href="#tentang-detail"]'));}
+      else if(href!=='#'&&href!=='#produk-detail'&&href!=='#layanan-detail'){simpanPosisi();goHome();if(href==='#top'&&!menu.contains(a))setActiveNav(berandaLink);}
+    }
+    if(!e.target.closest('.drop')){var od=menu.querySelectorAll('.drop.open');for(var i=0;i<od.length;i++)od[i].classList.remove('open')}
+  });
+  document.getElementById('backhome').addEventListener('click',function(){catat('#top');goHome();setActiveNav(berandaLink);keAtas(0);});
   document.getElementById('rfq').addEventListener('submit',function(e){
     e.preventDefault();
     document.getElementById('ok').classList.add('show');
     this.querySelector('button').textContent='Terkirim ✓';
   });
-  document.getElementById('subBtn').addEventListener('click',function(){this.textContent='Terdaftar ✓'});
+  document.getElementById('subBtn').addEventListener('click',function(){var m=document.getElementById('subEmail');if(m.reportValidity()){m.value='';openPmodal('newsletter');}});
   document.getElementById('yr').textContent=new Date().getFullYear();
+  /* ===== [PRODUK-BARU 3/4] JAVASCRIPT KATALOG & DAFTAR RFQ — MULAI =====
+     CARA MENAMBAH / MENGUBAH PRODUK: cukup ubah daftar PRODUK di bawah ini.
+     Salin satu blok { ... }, tempel, lalu ganti isinya. Kartu, filter, modal, dan RFQ ikut otomatis.
+       kat      : instrumen | glassware | reagen | alatukur | consumable
+       sku      : wajib berbeda untuk tiap produk
+       izin     : nomor izin edar (yang tertulis sekarang hanya CONTOH, digit akhirnya disamarkan)
+       ekatalog : true / false
+       tkdn     : angka persen, atau 0 bila tidak ada
+       akd      : true bila izin edarnya AKD (alat kesehatan dalam negeri); produk lab umum tidak wajib izin edar
+       ready    : true = Ready Stock, false = Inden
+       foto     : alamat foto (URL Unsplash atau foto sendiri, misal images/mikroskop.jpg)
+       poin     : 2 spesifikasi singkat di kartu
+       spek     : isi tabel modal, tiap baris ['nama', 'nilai'] */
+  var PRODUK=[
+    {kat:'instrumen',nama:'Mikroskop Binokuler',sku:'INS-MIK-001',izin:'KEMENKES RI AKL 20502310xxx',ekatalog:true,tkdn:0,akd:false,ready:true,
+     foto:'https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&w=640&h=400&q=75',desk:'Mikroskop biologi untuk pengamatan preparat dan praktikum.',
+     poin:['Pembesaran 40× – 1000×','Kepala binokuler 30°, lampu LED'],
+     spek:[['Tipe kepala','Binokuler, miring 30°, dapat diputar 360°'],['Lensa okuler','WF 10×/18 mm'],['Lensa objektif','Akromatik 4×, 10×, 40×, 100× (oil)'],['Pembesaran total','40× – 1000×'],['Kondensor','Abbe NA 1,25 dengan diafragma iris'],['Meja preparat','Mekanik dua lapis, gerak X-Y'],['Pencahayaan','LED 3 W, intensitas dapat diatur'],['Catu daya','AC 100–240 V, 50/60 Hz'],['Garansi','1 tahun']]},
+    {kat:'instrumen',nama:'Mikroskop Stereo Zoom',sku:'INS-STR-002',izin:'Non-alkes (CoO tersedia)',ekatalog:true,tkdn:0,akd:false,ready:false,
+     foto:'https://images.unsplash.com/photo-1526930382372-67bf22c0fce2?auto=format&fit=crop&w=640&h=400&q=75',desk:'Pengamatan sampel tiga dimensi untuk material dan biologi.',
+     poin:['Zoom kontinu 0,7× – 4,5×','Jarak kerja 100 mm'],
+     spek:[['Tipe kepala','Trinokuler, miring 45°'],['Lensa okuler','WF 10×/20 mm'],['Rentang zoom','0,7× – 4,5× kontinu'],['Pembesaran total','7× – 45×'],['Jarak kerja','100 mm'],['Penyangga','Tiang dengan pengatur fokus'],['Pencahayaan','LED ring, intensitas dapat diatur'],['Kamera','Port C-mount'],['Garansi','1 tahun'],['Waktu inden','4 – 6 minggu']]},
+    {kat:'instrumen',nama:'Centrifuge',sku:'INS-CTF-003',izin:'KEMENKES RI AKD 10502311xxx',ekatalog:true,tkdn:41,akd:true,ready:true,
+     foto:'https://images.unsplash.com/photo-1748278739348-d9886621530f?auto=format&fit=crop&w=640&h=400&q=75',desk:'Pemisahan sampel cair secara cepat dan stabil.',
+     poin:['Kecepatan hingga 6.000 rpm','Rotor 8 × 15 mL, timer digital'],
+     spek:[['Kecepatan maksimum','6.000 rpm'],['RCF maksimum','±4.000 × g'],['Kapasitas rotor','8 × 15 mL'],['Tipe rotor','Sudut tetap'],['Timer','1 – 99 menit dan mode kontinu'],['Tampilan','LCD digital'],['Pengaman','Kunci tutup otomatis, deteksi tidak seimbang'],['Motor','Brushless DC'],['Catu daya','AC 220 V, 50 Hz'],['Garansi','1 tahun']]},
+    {kat:'instrumen',nama:'Spektrofotometer UV-Vis',sku:'INS-SPK-004',izin:'Non-alkes (CoO tersedia)',ekatalog:true,tkdn:0,akd:false,ready:false,
+     foto:'https://images.unsplash.com/photo-1748279265142-8238365920ad?auto=format&fit=crop&w=640&h=400&q=75',alt:'Kuvet dimasukkan ke alat ukur optik',desk:'Analisis kuantitatif larutan untuk uji air, pangan, dan kimia.',
+     poin:['Panjang gelombang 190 – 1100 nm','Lebar celah 1,8 nm'],
+     spek:[['Rentang panjang gelombang','190 – 1100 nm'],['Lebar celah spektral','1,8 nm'],['Akurasi panjang gelombang','±0,5 nm'],['Rentang fotometrik','-0,3 – 3,0 Abs'],['Akurasi fotometrik','±0,3% T'],['Sumber cahaya','Lampu deuterium dan tungsten'],['Tempat kuvet','4 posisi, 10 mm'],['Konektivitas','USB, perangkat lunak PC'],['Garansi','1 tahun'],['Waktu inden','6 – 8 minggu']]},
+    {kat:'alatukur',nama:'Mikropipet Variabel',sku:'UKR-PIP-005',izin:'KEMENKES RI AKL 10502313xxx',ekatalog:true,tkdn:0,akd:false,ready:true,
+     foto:'https://images.unsplash.com/photo-1646956141700-55bd6bc59d95?auto=format&fit=crop&w=640&h=400&q=75',desk:'Pemindahan cairan volume kecil secara presisi.',
+     poin:['Rentang 0,5 – 1000 µL','Sertifikat kalibrasi ISO 8655'],
+     spek:[['Tipe','Single channel, volume variabel'],['Pilihan rentang','0,5–10 µL, 10–100 µL, 100–1000 µL'],['Akurasi','±1,0% pada volume maksimum'],['Presisi (CV)','≤0,5% pada volume maksimum'],['Tampilan volume','Digital mekanik 4 digit'],['Sterilisasi','Autoklaf 121 °C, 20 menit'],['Kalibrasi','Sertifikat individual sesuai ISO 8655'],['Kelengkapan','Tip, alat kalibrasi, pelumas'],['Garansi','1 tahun']]},
+    {kat:'glassware',nama:'Beaker & Labu Erlenmeyer',sku:'GLS-BKR-006',izin:'Non-alkes (CoC tersedia)',ekatalog:false,tkdn:40,akd:false,ready:true,
+     foto:'https://images.unsplash.com/photo-1617155093730-a8bf47be792d?auto=format&fit=crop&w=640&h=400&q=75',desk:'Alat gelas borosilikat tahan panas berbagai ukuran.',
+     poin:['Kaca borosilikat 3.3','Volume 50 – 2000 mL'],
+     spek:[['Bahan','Kaca borosilikat 3.3 (ISO 3585)'],['Volume beaker','50, 100, 250, 500, 1000, 2000 mL'],['Volume Erlenmeyer','100, 250, 500, 1000, 2000 mL'],['Skala','Cetak permanen, akurasi ±5%'],['Bentuk mulut','Bibir tuang (beaker), leher sempit (Erlenmeyer)'],['Sterilisasi','Autoklaf 121 °C'],['Kemasan','10 pcs per boks (1 pcs untuk 2000 mL)']]},
+    {kat:'reagen',nama:'Larutan Standar & Buffer',sku:'RGN-STD-007',izin:'Non-alkes (CoA & SDS tersedia)',ekatalog:true,tkdn:45,akd:false,ready:true,
+     foto:'https://images.unsplash.com/photo-1595500381966-eee2034aae48?auto=format&fit=crop&w=640&h=400&q=75',alt:'Larutan dalam labu kaca bertutup',desk:'Larutan standar dan buffer tertelusur untuk kalibrasi.',
+     poin:['Buffer pH 4,00 / 7,00 / 10,00','Tertelusur NIST, disertai CoA'],
+     spek:[['Jenis','Larutan buffer pH siap pakai'],['Nilai pH (25 °C)','4,00 / 7,00 / 10,00'],['Ketidakpastian','±0,02 pH pada 25 °C'],['Ketertelusuran','SRM NIST'],['Volume kemasan','500 mL'],['Dokumen','CoA per lot dan SDS'],['Penyimpanan','15 – 25 °C, tertutup rapat'],['Masa simpan','24 bulan sebelum dibuka']]},
+    {kat:'consumable',nama:'Tabung Sentrifus 15 mL',sku:'CNS-TBG-008',izin:'KEMENKES RI AKD 10502314xxx',ekatalog:false,tkdn:42,akd:true,ready:true,
+     foto:'https://images.unsplash.com/photo-1715442405505-e53ddb9f7d26?auto=format&fit=crop&w=640&h=400&q=75',desk:'Tabung conical steril untuk preparasi dan penyimpanan sampel.',
+     poin:['Polipropilena, steril','Tahan hingga 9.000 × g'],
+     spek:[['Bahan tabung','Polipropilena (PP)'],['Volume','15 mL, skala 0,5 mL'],['Bentuk dasar','Conical'],['Tutup','Ulir HDPE, anti bocor'],['RCF maksimum','9.000 × g'],['Rentang suhu','-80 – 120 °C'],['Sterilitas','Steril, bebas DNase/RNase'],['Kemasan','50 pcs per pak, 500 pcs per karton']]}
+  ];
+  var NAMA_KAT={instrumen:'Instrumen',glassware:'Glassware',reagen:'Reagen & Kimia',alatukur:'Alat Ukur',consumable:'Consumable'};
+  function el(id){return document.getElementById(id);}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+  function badge(p){return (p.ekatalog?'<span class="pk-badge ekat">e-Katalog</span>':'')
+      +(p.tkdn?'<span class="pk-badge tkdn">TKDN '+p.tkdn+'%</span>':'')
+      +(p.ready?'<span class="pk-badge stok">Ready Stock</span>':'<span class="pk-badge inden">Inden</span>');}
+
+  // --- 1. Membuat kartu dari daftar PRODUK ---
+  var katGrid=el('katGrid'),katEmpty=el('katEmpty'),kartu=[];
+  PRODUK.forEach(function(p,i){
+    var c=document.createElement('div');
+    c.className='pc';c.setAttribute('data-i',i);
+    c.innerHTML='<div class="ph"><img src="'+esc(p.foto)+'" alt="'+esc(p.alt||p.nama)+'" loading="lazy"><div class="pk-badges">'
+      +badge(p)
+      +'</div></div><div class="bd"><div class="pk-cat">'+esc(NAMA_KAT[p.kat])+'</div>'
+      +'<div class="pk-kode"><span>SKU: '+esc(p.sku)+'</span><span>'+esc(p.izin)+'</span></div>'
+      +'<h3>'+esc(p.nama)+'</h3><div class="d">'+esc(p.desk)+'</div>'
+      +'<ul class="pk-poin">'+p.poin.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>'
+      +'<div class="pk-aksi"><button type="button" class="pk-btn out" aria-label="Detail Spesifikasi '+esc(p.nama)+'">Detail Spesifikasi</button>'
+      +'<button type="button" class="pk-btn" data-rfq="'+i+'"></button></div></div>';
+    katGrid.insertBefore(c,katEmpty);kartu.push(c);
+  });
+
+  // --- 2. Filter kategori (kiri) + pill pengadaan (atas), bekerja bersamaan ---
+  var katAktif='all',tagAktif='all';
+  var catLinks=document.querySelectorAll('#katCatl a'),pills=document.querySelectorAll('#pkPills .pk-pill');
+  // Pencarian: semua kata yang diketik harus ada di nama, SKU, kategori, keterangan, atau spesifikasi
+  var cari='';
+  function cocokCari(p){
+    if(!cari)return true;
+    var isi=[p.nama,p.sku,p.izin,NAMA_KAT[p.kat],p.desk,p.poin.join(' '),p.spek.join(' ')].join(' ').toLowerCase();
+    return cari.toLowerCase().split(/\s+/).every(function(k){return isi.indexOf(k)>=0;});
+  }
+  function cocokTag(p){
+    if(!cocokCari(p))return false;
+    if(tagAktif==='ekatalog')return p.ekatalog;
+    if(tagAktif==='tkdn')return p.tkdn>0||p.akd;
+    if(tagAktif==='ready')return p.ready;
+    return true;
+  }
+  function terapkanFilter(){
+    var n=0,jml={all:0};
+    PRODUK.forEach(function(p,i){
+      var t=cocokTag(p),tampil=t&&(katAktif==='all'||p.kat===katAktif);
+      if(t){jml.all++;jml[p.kat]=(jml[p.kat]||0)+1;}
+      kartu[i].hidden=!tampil;if(tampil)n++;
+    });
+    el('katCount').textContent=n;el('katCari').textContent=cari?' untuk “'+cari+'”':'';katEmpty.hidden=n>0;
+    catLinks.forEach(function(a){var k=a.getAttribute('data-cat');a.classList.toggle('on',k===katAktif);a.querySelector('.kc').textContent=jml[k]||0;});
+    pills.forEach(function(b){var on=b.getAttribute('data-tag')===tagAktif;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+  }
+  function filterProduk(cat){katAktif=cat||'all';terapkanFilter();}
+  catLinks.forEach(function(a){a.addEventListener('click',function(){var k=a.getAttribute('data-cat');filterProduk(k);catat('#/produk'+(k!=='all'?'/'+k:''),true);});});
+  pills.forEach(function(b){b.addEventListener('click',function(){tagAktif=b.getAttribute('data-tag');terapkanFilter();});});
+  el('katReset').addEventListener('click',function(){hapusCari();tagAktif='all';filterProduk('all');});
+  function hapusCari(){cari='';el('cariInput').value='';}
+  function jalankanCari(){
+    cari=el('cariInput').value.trim();
+    if(!produkView.hidden){if(cari){katAktif='all';tagAktif='all';}terapkanFilter();return;}
+    if(cari){tagAktif='all';goProduk('all');setActiveNav(menu.querySelector('a[data-cat]'));}
+  }
+  el('cariInput').addEventListener('input',function(){if(!produkView.hidden)jalankanCari();});
+  el('cariInput').addEventListener('keydown',function(e){if(e.key==='Enter'){jalankanCari();window.scrollTo(0,0);}});
+  el('cariIkon').addEventListener('click',function(){if(el('cariInput').value.trim())jalankanCari();else el('cariInput').focus();});
+  el('katSort').addEventListener('change',function(){
+    var urut=kartu.slice();
+    if(this.value==='az')urut.sort(function(a,b){return PRODUK[a.getAttribute('data-i')].nama.localeCompare(PRODUK[b.getAttribute('data-i')].nama);});
+    urut.forEach(function(c){katGrid.insertBefore(c,katEmpty);});
+  });
+  document.addEventListener('click',function(e){if(e.target.closest('.kat-kontak'))goKontak();});
+
+  // --- 3. Modal spesifikasi ---
+  var spekModal=el('spekModal'),spekFokus=null;
+  function bukaSpek(i,asal){
+    var p=PRODUK[i];
+    el('spekCat').textContent=NAMA_KAT[p.kat];el('spekNama').textContent=p.nama;
+    el('spekFoto').src=p.foto;el('spekFoto').alt=p.alt||p.nama;
+    el('spekBadge').innerHTML=badge(p);el('spekDesk').textContent=p.desk;
+    el('spekPoin').innerHTML=p.poin.map(function(x){return '<li>'+esc(x)+'</li>';}).join('');
+    el('spekKode').innerHTML='<span>SKU: '+esc(p.sku)+'</span><span>'+esc(p.izin)+'</span>';
+    function grup(judul,isi){return '<tr class="grup"><th colspan="2" scope="colgroup">'+judul+'</th></tr>'+isi.map(function(b){return '<tr><th scope="row">'+esc(b[0])+'</th><td>'+esc(b[1])+'</td></tr>';}).join('');}
+    el('spekIsi').innerHTML=grup('Spesifikasi Teknis',p.spek)
+      +grup('Legalitas &amp; Pengadaan',[['Kode SKU',p.sku],['Izin edar',p.izin],['e-Katalog LKPP',p.ekatalog?'Tersedia':'Belum tersedia'],['TKDN',p.tkdn?p.tkdn+'%':'–'],['Ketersediaan',p.ready?'Ready Stock':'Inden']]);
+    el('spekRfq').setAttribute('data-rfq',i);perbaruiRfq();
+    spekFokus=asal;spekModal.hidden=false;try{simpanPosisi();history.pushState({modal:1},'',location.href);}catch(x){}document.body.style.overflow='hidden';
+    spekModal.querySelector('.spek-bd').scrollTop=0;el('spekDua').scrollTop=0;el('spekX').focus();
+  }
+  // Tombol PDF masih SIMULASI: membuka pop-up. Kalau file asli sudah ada, ganti isi bukaPdf dengan: window.open('dokumen/nama-file.pdf')
+  var pdfModal=el('pdfModal');
+  function bukaPdf(){pdfModal.hidden=false;el('pdfBack').focus();}
+  function tutupPdf(){pdfModal.hidden=true;el('spekPdf').focus();}
+  el('spekPdf').addEventListener('click',bukaPdf);
+  el('pdfX').addEventListener('click',tutupPdf);el('pdfBack').addEventListener('click',tutupPdf);
+  pdfModal.addEventListener('click',function(e){if(e.target===pdfModal)tutupPdf();});
+  function tutupSpek(dariMundur){if(spekModal.hidden)return;if(dariMundur!==true&&history.state&&history.state.modal){abaikanMundur=true;history.back();}pdfModal.hidden=true;spekModal.hidden=true;document.body.style.overflow='';if(spekFokus)spekFokus.focus();}
+  el('spekX').addEventListener('click',tutupSpek);el('spekTutup').addEventListener('click',tutupSpek);
+  spekModal.addEventListener('click',function(e){if(e.target===spekModal)tutupSpek();});
+  document.addEventListener('keydown',function(e){
+    if(!pdfModal.hidden){ // pop-up PDF ditutup lebih dulu
+      if(e.key==='Escape')tutupPdf();
+      if(e.key==='Tab'){e.preventDefault();(document.activeElement===el('pdfBack')?el('pdfX'):el('pdfBack')).focus();}
+      return;
+    }
+    if(spekModal.hidden)return;
+    if(e.key==='Escape')tutupSpek();
+    if(e.key==='Tab'){ // tombol Tab tetap berputar di dalam modal
+      var a=el('spekX'),z=el('spekRfq');
+      if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}
+      else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}
+    }
+  });
+
+  // --- 4. Daftar RFQ (keranjang penawaran) ---
+  var daftarRfq=[],teksOtomatis='',kolomKebutuhan=el('ms');
+  function ubahRfq(i){
+    var x=daftarRfq.indexOf(i);
+    if(x>=0)daftarRfq.splice(x,1);else daftarRfq.push(i);
+    perbaruiRfq();if(teksOtomatis)isiForm();
+  }
+  function perbaruiRfq(){
+    document.querySelectorAll('.pk-btn[data-rfq]').forEach(function(b){
+      var i=+b.getAttribute('data-rfq'),ada=daftarRfq.indexOf(i)>=0;
+      b.textContent=ada?'✓ Di Daftar':'+ Daftar RFQ';b.classList.toggle('sudah',ada);
+      b.setAttribute('aria-label',(ada?'Hapus dari Daftar RFQ: ':'Tambah ke Daftar RFQ: ')+(PRODUK[i]?PRODUK[i].nama:''));
+    });
+    el('rfqJml').textContent=daftarRfq.length;
+    el('rfqBar').hidden=!daftarRfq.length;
+    produkView.classList.toggle('ada-rfq',daftarRfq.length>0);
+    el('rfqList').innerHTML=daftarRfq.map(function(i){var p=PRODUK[i];return '<li><div>'+esc(p.nama)+'<code>'+esc(p.sku)+'</code></div><button type="button" data-hapus="'+i+'" aria-label="Hapus '+esc(p.nama)+'">&times;</button></li>';}).join('');
+    if(!daftarRfq.length)bukaDaftar(false);
+  }
+  function bukaDaftar(buka){el('rfqList').hidden=!buka;el('rfqToggle').setAttribute('aria-expanded',buka);el('rfqLihat').textContent=buka?'Tutup':'Lihat';}
+  el('rfqToggle').addEventListener('click',function(){bukaDaftar(el('rfqList').hidden);});
+  el('rfqList').addEventListener('click',function(e){var b=e.target.closest('[data-hapus]');if(b)ubahRfq(+b.getAttribute('data-hapus'));});
+  el('spekRfq').addEventListener('click',function(){ubahRfq(+this.getAttribute('data-rfq'));});
+  katGrid.addEventListener('click',function(e){
+    var c=e.target.closest('.pc');if(!c)return;
+    var r=e.target.closest('[data-rfq]');
+    if(r)ubahRfq(+r.getAttribute('data-rfq'));
+    else bukaSpek(+c.getAttribute('data-i'),c.querySelector('.pk-btn.out'));
+  });
+  // Mengisi kolom "Kebutuhan" tanpa menghapus tulisan pengunjung sendiri
+  function isiForm(){
+    var baru=daftarRfq.length?'Mohon penawaran untuk produk berikut:\n'+daftarRfq.map(function(i,n){return (n+1)+'. '+PRODUK[i].nama+' (SKU: '+PRODUK[i].sku+')';}).join('\n'):'';
+    var isi=kolomKebutuhan.value;
+    if(teksOtomatis&&isi.indexOf(teksOtomatis)>=0)isi=isi.split(teksOtomatis).join(baru);
+    else if(baru)isi=isi.trim()?isi.trim()+'\n\n'+baru:baru;
+    kolomKebutuhan.value=isi;teksOtomatis=baru;
+    kolomKebutuhan.style.height='';
+  }
+  el('rfqGo').addEventListener('click',function(){
+    isiForm();goKontak();
+    if(kolomKebutuhan.scrollHeight>kolomKebutuhan.clientHeight)kolomKebutuhan.style.height=Math.min(kolomKebutuhan.scrollHeight+4,260)+'px';
+    var f=el('rfq');
+    window.scrollTo({top:f.getBoundingClientRect().top+window.pageYOffset-96});
+    if(window.matchMedia('(min-width:861px)').matches)el('nm').focus({preventScroll:true});
+  });
+  // Setelah form dikirim, Daftar RFQ dikosongkan
+  el('rfq').addEventListener('submit',function(){teksOtomatis='';daftarRfq=[];perbaruiRfq();});
+  perbaruiRfq();terapkanFilter();
+  /* ===== [PRODUK-BARU 3/4] JAVASCRIPT — SELESAI ===== */
+  // Tab layanan
+  var ltabs=document.querySelectorAll('#layanan-detail .tab'),lpanels=document.querySelectorAll('#layanan-detail .panel');
+  // Setelah layanan diklik: geser halus sampai tombol berada 24px di bawah menu, isi langsung terlihat
+  function geserKeTab(){
+    var bar=document.querySelector('.ly-bar'),menuAtas=document.querySelector('.hd').offsetHeight;
+    window.scrollTo({top:Math.max(0,bar.getBoundingClientRect().top+window.pageYOffset-menuAtas-24)});
+  }
+  function showLpanel(name){
+    for(var i=0;i<ltabs.length;i++){var on=ltabs[i].getAttribute('data-panel')===name;ltabs[i].classList.toggle('active',on);ltabs[i].setAttribute('aria-selected',on);if(on){var tb=ltabs[i].parentNode;tb.scrollLeft=ltabs[i].offsetLeft-tb.offsetLeft-20;}}
+    for(var k=0;k<lpanels.length;k++){var tutup=lpanels[k].id!=='lpanel-'+name;lpanels[k].hidden=tutup;lpanels[k].style.display=tutup?'none':'';}
+  }
+  for(var lt=0;lt<ltabs.length;lt++){ltabs[lt].addEventListener('click',function(){var n=this.getAttribute('data-panel');showLpanel(n);catat('#/layanan/'+n,true);geserKeTab();});}
+  document.getElementById('backhome-l').addEventListener('click',function(){catat('#top');goHome();setActiveNav(berandaLink);keAtas(0);});
+  document.getElementById('backhome-t').addEventListener('click',function(){catat('#top');goHome();setActiveNav(berandaLink);keAtas(0);});
+  var layananBtn=menu.querySelector('a[data-lpanel]');
+  var svcCards=document.querySelectorAll('.svc-card[data-lpanel]');
+  for(var sc=0;sc<svcCards.length;sc++){svcCards[sc].addEventListener('click',function(){goLayanan(this.getAttribute('data-lpanel'));setActiveNav(layananBtn);});}
+  // Popup prototipe untuk kartu produk
+  var pmodal=document.getElementById('pmodal');
+  // Pop-up keterangan demo; teksnya menyesuaikan tautan yang diklik
+  var pJudul=document.getElementById('pmodal-title'),pTeks=document.getElementById('pmodal-teks'),pBack=document.getElementById('pmodal-back');
+  var INFO={
+    artikel:['Artikel contoh','Di website final, tautan ini membuka artikel lengkapnya. Isinya bisa ditulis dan diperbarui oleh tim Anda.'],
+    sosmed:['Tautan media sosial','Di website final, ikon ini membuka akun media sosial resmi perusahaan Anda.'],
+    newsletter:['Contoh pendaftaran','Email Anda tidak disimpan karena ini masih demo. Di website final, pendaftar otomatis tercatat.'],
+    asli:[pJudul.textContent,pTeks.textContent]
+  };
+  function openPmodal(jenis){var t=INFO[jenis]||INFO.asli;pJudul.textContent=t[0];pTeks.textContent=t[1];pBack.textContent=INFO[jenis]?'Tutup':'Kembali ke menu';pmodal.hidden=false;pBack.focus();}
+  document.addEventListener('click',function(e){var a=e.target.closest('[data-info]');if(a){e.preventDefault();openPmodal(a.getAttribute('data-info'));}});
+  function closePmodal(){pmodal.hidden=true;}
+  // [PRODUK-BARU 4/4] kartu produk (.pc) kini membuka modal spesifikasi, jadi dilepas dari popup prototipe
+  // Kartu kategori di Beranda: yang punya data-kat membuka katalog, sisanya masih pop-up prototipe
+  function bukaKategori(k){hapusCari();tagAktif='all';goProduk(k);setActiveNav(menu.querySelector('a[data-cat]'));}
+  document.addEventListener('click',function(e){var c=e.target.closest('.item,.cat');if(!c)return;var k=c.getAttribute('data-kat');if(k)bukaKategori(k);else openPmodal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.matches&&e.target.matches('.cat[data-kat]'))bukaKategori(e.target.getAttribute('data-kat'));});
+  document.getElementById('pmodal-back').addEventListener('click',closePmodal);
+  document.getElementById('pmodal-x').addEventListener('click',closePmodal);
+  pmodal.addEventListener('click',function(e){if(e.target===pmodal)closePmodal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pmodal.hidden)closePmodal();});
+  // Membuka halaman sesuai alamat (#/produk, #/layanan/kalibrasi, #kontak, ...): dipakai saat mundur, maju, dan muat ulang
+  function bukaAlamat(y){
+    var h=location.hash,b=h.split('/');sedangMundur=true;
+    try{
+      if(b[1]==='produk'){goProduk(NAMA_KAT[b[2]]?b[2]:'all');setActiveNav(menu.querySelector('a[data-cat]'));if(y)keAtas(y);}
+      else if(b[1]==='layanan'){goLayanan(document.getElementById('lpanel-'+b[2])?b[2]:'pengadaan');setActiveNav(layananBtn);if(y)keAtas(y);}
+      else if(b[1]==='tentang'){goTentang();setActiveNav(menu.querySelector('a[href="#tentang-detail"]'));if(y)keAtas(y);}
+      else{
+        goHome();var t=/^#[\w-]+$/.test(h)&&h!=='#top'?document.getElementById(h.slice(1)):null;
+        if(t&&!home.contains(t))t=null;
+        setActiveNav((t&&menu.querySelector('a[href="'+h+'"]'))||berandaLink);
+        if(typeof y==='number')keAtas(y);else if(t)t.scrollIntoView();else keAtas(0);
+      }
+    }finally{sedangMundur=false;}
+  }
+  window.addEventListener('popstate',function(e){
+    if(abaikanMundur){abaikanMundur=false;return;}
+    pmodal.hidden=true;
+    if(!spekModal.hidden){tutupSpek(true);return;}
+    bukaAlamat(e.state&&e.state.y);
+  });
+  if(/^#\//.test(location.hash))bukaAlamat();
 </script>
 </body>
 </html>
