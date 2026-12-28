@@ -570,7 +570,7 @@
 </style>
 <!-- Halaman Produk (katalog) -->
 <style>
-  #produk-detail{padding-top:0}
+  #produk-detail,#tentang-detail{padding-top:0}
   .kat-hero{position:relative;overflow:hidden;min-height:400px;display:flex;align-items:center;margin-bottom:26px;background:var(--navy)}
   .kat-hero .kh-back{position:absolute;top:18px;left:0;right:0;z-index:4}
   .kat-hero .kh-back .backhome{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);margin-bottom:0}
@@ -969,17 +969,18 @@
   @media (max-width:860px){.tt-top,.tt-misi,.tt-keu{grid-template-columns:1fr}.tt-keu{grid-template-columns:1fr 1fr}}
 </style>
 <section class="pdetail" id="tentang-detail" hidden>
-  <div class="wrap">
-    <button type="button" class="backhome" id="backhome-t"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg> Kembali ke Beranda</button>
-    <div class="pagebanner">
-      <img src="https://images.unsplash.com/photo-1783454975251-8baeadeb91f7?auto=format&amp;fit=crop&amp;w=1600&amp;h=500&amp;q=75&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.57" alt="Meja laboratorium dengan alat gelas dan pemanas" loading="lazy">
-      <div class="pb-ov"></div>
-      <div class="pb-in">
-        <div class="pb-lbl">Tentang Kami</div>
-        <h2>Nama Perusahaan Anda</h2>
-        <p>Solusi Alat Laboratorium, Reagen &amp; Pengadaan</p>
-      </div>
+  <!-- [HERO TENTANG] memakai gaya yang sama dengan hero halaman Produk dan Layanan (.kat-hero) — revisi 2026-12-28 -->
+  <div class="kat-hero">
+    <img src="https://images.unsplash.com/photo-1783454975251-8baeadeb91f7?auto=format&amp;fit=crop&amp;w=1800&amp;h=800&amp;q=75&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.57" alt="Meja laboratorium dengan alat gelas dan pemanas" loading="lazy">
+    <div class="kov"></div>
+    <div class="kh-back"><div class="wrap"><button type="button" class="backhome" id="backhome-t"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg> Kembali ke Beranda</button></div></div>
+    <div class="wrap kin">
+      <span class="klbl">Tentang Kami</span>
+      <h2>Nama Perusahaan <em>Anda</em></h2>
+      <p>Solusi Alat Laboratorium, Reagen &amp; Pengadaan</p>
     </div>
+  </div>
+  <div class="wrap">
     <div class="tt-top">
       <div>
         <p>Kami adalah mitra terpercaya untuk peralatan laboratorium dan reagen, siap mendampingi setiap pengujian Anda dengan cepat dan tepat.</p>
@@ -1073,6 +1074,160 @@
     </div>
   </div>
 </footer>
+<!-- ===== [RINGKAS HP] tampilan ringkas khusus HP (lebar layar sampai 640px) — MULAI =====
+     revisi 2026-12-28: halaman lebih pendek dan produk tampil 2 per baris. Laptop & tablet tidak berubah.
+     Untuk membatalkan: hapus blok ini sampai tulisan SELESAI. -->
+<style>
+  @media (max-width:640px){
+    .tb-right{display:none}
+    .topbar-in{justify-content:space-between;min-height:34px;padding-top:5px;padding-bottom:5px;gap:8px;flex-wrap:nowrap;font-size:12px}
+    .demo-badge{font-size:10px;padding:5px 9px}
+    .sec{padding:38px 0}
+    .sec-top{margin-bottom:18px;gap:8px}
+    .sec-top h2,.about-copy h2,.cta-left h2{font-size:22px}
+    /* Beranda */
+    .hero-photo{aspect-ratio:2/1}
+    .hero-in{padding-block:18px 16px}
+    .pill{font-size:12px;padding:5px 11px;margin-bottom:12px}
+    .hero h1{font-size:28px}
+    .hero .lead{font-size:14.5px;margin-top:10px}
+    .hero-cta{margin-top:18px;gap:8px;flex-wrap:nowrap}
+    .hero-cta .btn{flex:1 1 auto;justify-content:center;padding:12px 8px;font-size:13px;gap:6px;white-space:nowrap}
+    .hero .dots{display:none}
+    .float-card{flex-direction:row;padding:4px}
+    .float-card .fc-row{flex:1 1 0;min-width:0;flex-direction:column;gap:6px;padding:10px 4px;text-align:center;white-space:normal}
+    .float-card .fc-row+.fc-row{border-top:0;border-left:1px solid rgba(230,189,99,.22)}
+    .fc-row b{font-size:11.5px;line-height:1.25}
+    .fc-row span{font-size:10.5px}
+    .cat-grid{gap:10px}
+    .cat{padding:10px}
+    .cat .thumb{aspect-ratio:2.5/1;margin-bottom:8px}
+    .cat .thumb svg{width:38px;height:38px}
+    .cat b{font-size:13px}
+    .svc-grid{grid-template-columns:1fr;gap:10px}
+    .svc-card{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:13px;padding:14px}
+    .svc-card .num{display:none}
+    .svc-ic{grid-row:1/3;width:42px;height:42px;border-radius:11px;margin:0}
+    .svc-ic svg{width:21px;height:21px}
+    .svc-card h3{font-size:15px;margin-bottom:3px}
+    .svc-card p{font-size:13px;line-height:1.45}
+    .why-in{grid-template-columns:1fr 1fr;gap:14px 10px;padding:18px 16px}
+    .why-in h3{grid-column:1/-1;font-size:17px}
+    .why-in::after{display:none}
+    .why-item{gap:9px}
+    .why-item .ic{width:34px;height:34px;border-radius:9px}
+    .why-item .ic svg{width:18px;height:18px}
+    .why-item b{font-size:12.5px}
+    .why-item span{font-size:11.5px}
+    .about-in{gap:18px}
+    .about-copy p,.cta-left>p{font-size:14.5px;margin-bottom:10px}
+    .about-figure{padding:10px;gap:8px;border-radius:14px}
+    .af-row{padding:11px}
+    .af-row p{font-size:13px}
+    .clients{padding:28px 0}
+    .clients .lbl{font-size:12px;margin-bottom:14px}
+    .logos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .logo-box{padding:10px 12px;min-width:0}
+    .logo-box:last-child:nth-child(odd){grid-column:1/-1;justify-content:center}
+    .logo-box b{font-size:13px}
+    .logo-box svg{width:21px;height:21px}
+    .logo-box small{font-size:9px}
+    .art-grid{gap:10px}
+    .art{display:grid;grid-template-columns:104px minmax(0,1fr)}
+    .art .cover{aspect-ratio:auto}
+    .art .cover svg{width:34px;height:34px}
+    .art .date{left:8px;top:8px;font-size:10px;padding:3px 7px}
+    .art-body{padding:12px 13px}
+    .art-body h4{font-size:14px;margin-bottom:4px}
+    .art-body p{font-size:12.5px;margin-bottom:6px;line-height:1.45}
+    .art-body a{font-size:12.5px;padding:4px 0}
+    .proof-in{grid-template-columns:repeat(4,1fr);gap:8px;padding-top:22px;padding-bottom:22px}
+    .proof .n{font-size:22px}
+    .proof .l{font-size:11px;line-height:1.3}
+    .cta-in{padding-top:0;padding-bottom:0;gap:18px}
+    .cl-line{padding:6px 0;font-size:14px}
+    .form{padding:18px}
+    /* Hero halaman Produk dan Layanan */
+    .kat-hero{min-height:0;margin-bottom:18px}
+    .kat-hero .kh-back{top:12px}
+    .kat-hero .kh-back .backhome{padding:7px 12px;font-size:12.5px}
+    .kat-hero .kin{padding-top:62px;padding-bottom:18px}
+    .kat-hero .klbl{margin-bottom:4px}
+    .kat-hero h2{font-size:25px;margin-bottom:5px}
+    .kat-hero p{font-size:13.5px;line-height:1.45}
+    .kat-hero .kov{background:linear-gradient(100deg,rgba(13,42,84,.93),rgba(13,42,84,.76) 60%,rgba(13,42,84,.45))}
+    /* Produk: filter dan kategori satu baris (bisa digeser), 2 kartu per baris */
+    .kat-tool{gap:10px;margin-bottom:12px}
+    .kat-tool>*{min-width:0}
+    .kat-tool .kcount{font-size:13px}
+    .kat-right{display:contents}
+    .kat-sort{order:1;margin-left:auto;font-size:12.5px}
+    .kat-sort select{padding:7px 8px;font-size:12.5px}
+    .pk-pills{order:2;flex:1 0 100%;width:100%;flex-wrap:nowrap;gap:7px;overflow-x:auto;scrollbar-width:none}
+    .pk-pill{flex:none;padding:10px 12px;font-size:12.5px}
+    .kat-layout{grid-template-columns:minmax(0,1fr);gap:14px}
+    .kat-side{display:contents}
+    .kat-side h4{display:none}
+    .kat-side .kat-catl{order:1;min-width:0;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
+    .pk-pills::-webkit-scrollbar,.kat-side .kat-catl::-webkit-scrollbar{display:none}
+    .kat-side .kat-catl a{flex:none;gap:7px;margin:0;padding:9px 12px;font-size:13px;white-space:nowrap;background:var(--surface);border:1px solid var(--line)}
+    .kat-side .kat-catl a.on{background:var(--soft);border-color:var(--brand)}
+    .kat-layout>.kat-grid{order:2}
+    .kat-side .kat-help{order:3;margin:0;padding:16px}
+    .kat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .pc .ph{height:112px}
+    .pc .bd{padding:11px 11px 12px}
+    .pc .d,.pc .pk-poin,.pc .pk-kode span+span{display:none}
+    .pc .pk-kode{font-size:10.5px;margin-top:3px}
+    .pc h3{font-size:14px;line-height:1.3;margin:5px 0 10px}
+    .pc .pk-badges{top:7px;left:7px;right:7px;gap:4px}
+    .pc .pk-badge{font-size:9.5px;padding:4px 6px}
+    .pc .pk-aksi{flex-direction:column;gap:6px}
+    .pc .pk-btn{flex:none;width:100%;min-height:40px;padding:8px 4px}
+    /* Layanan */
+    #layanan-detail .kin{padding-top:62px;padding-bottom:142px}
+    .ly-bar{bottom:16px}
+    .cp-head h2{font-size:21px}
+    .ly-grid{gap:20px}
+    .ly-jdl{font-size:16px;margin-bottom:12px}
+    .ly-step li{gap:12px;padding-bottom:15px}
+    .ly-step .n{width:34px;height:34px;font-size:14px;border-radius:9px}
+    .ly-step li:not(:last-child)::before{left:16px;top:34px}
+    .ly-step h4{font-size:15px;margin:0 0 2px}
+    .ly-step p{font-size:13.5px;line-height:1.45}
+    .ly-dok h3{font-size:15px;padding:13px 16px}
+    .ly-dok ul{padding:2px 16px 6px}
+    .ly-dok li{padding:10px 0;gap:11px}
+    /* Tentang Kami */
+    .tt-top{gap:14px;margin-bottom:30px}
+    .tt-office{padding:16px}
+    .tt-sech{margin-bottom:14px}
+    .tt-sech h2{font-size:21px}
+    .tt-keu,.tt-patuh{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+    .tt-patuh{margin-bottom:30px}
+    .tt-kcard{padding:14px 13px}
+    .tt-kcard .ic{width:38px;height:38px;border-radius:10px;margin-bottom:9px}
+    .tt-kcard .ic svg{width:19px;height:19px}
+    .tt-kcard h3{font-size:14px;margin-bottom:4px}
+    .tt-patuh .no{padding-top:9px;font-size:10.5px;overflow-wrap:anywhere}
+    .tt-visi{padding:20px;margin-bottom:30px;border-radius:16px}
+    .tt-visi p{font-size:16px}
+    .tt-misi{gap:8px;margin-bottom:30px}
+    .tt-mcard{display:flex;align-items:center;gap:14px;padding:13px 15px}
+    .tt-mcard .n{font-size:22px;margin:0}
+    .tt-mcard p{font-size:13.5px}
+  }
+  /* HP yang sangat kecil */
+  @media (max-width:350px){
+    .topbar-in{font-size:10.5px}
+    .tb-item{white-space:nowrap;gap:5px}
+    .hero-cta{flex-wrap:wrap}
+    .pc h3{font-size:12.5px}
+    .pc .pk-btn{font-size:11.5px}
+    #layanan-detail .kin{padding-bottom:152px}
+  }
+</style>
+<!-- ===== [RINGKAS HP] — SELESAI ===== -->
 
 <script>
   var burger=document.getElementById('burger'),menu=document.getElementById('menu');
@@ -1216,7 +1371,14 @@
     if(tagAktif==='ready')return p.ready;
     return true;
   }
-  function terapkanFilter(){
+  // [RINGKAS HP] geser baris kategori & filter supaya pilihan yang aktif terlihat (di laptop tidak berpengaruh)
+  function geserPilihan(){
+    [el('katCatl'),el('pkPills')].forEach(function(b){
+      var a=b.querySelector('.on');if(!a||b.scrollWidth<=b.clientWidth)return;
+      var x=a.getBoundingClientRect(),y=b.getBoundingClientRect();b.scrollLeft+=x.left-y.left-(y.width-x.width)/2;
+    });
+  }
+  function terapkanFilter(){setTimeout(geserPilihan,0);
     var n=0,jml={all:0};
     PRODUK.forEach(function(p,i){
       var t=cocokTag(p),tampil=t&&(katAktif==='all'||p.kat===katAktif);
